@@ -257,3 +257,27 @@
     100% { transform: scale(2.5); opacity: 0; }
   }
 }
+
+/* Static HTML is the full directory, not a bot-only alternate page. */
+html:not([data-interactive="true"]) .js-only {
+  display: none !important;
+}
+
+html:not([data-interactive="true"]) .animate-fade-up {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-fade-up {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .animate-ping, .animate-pulse, .live-pulse::before {
+    animation: none !important;
+  }
+  .glass-card:hover { transform: none; }
+}

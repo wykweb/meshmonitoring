@@ -1,0 +1,19 @@
+# MeshMonitoring
+
+> Community directory of Meshtastic and MeshCore monitoring feeds, maps, dashboards, software, regional communities, and articles in Canada, the USA, and beyond.
+
+The homepage lists 193 resources across five sections. Listings link to independently operated external services; inclusion does not establish affiliation or guarantee availability. Some resources require an account or a configured radio network.
+
+## Homepage sections
+
+- [Canada Core Services](https://meshmonitoring.com/#canada): 38 directory listings.
+- [Community Networks and Services](https://meshmonitoring.com/#community): 55 directory listings.
+- [Mesh Tools and Resources](https://meshmonitoring.com/#resources): 22 directory listings.
+- [USA Regional Mesh Communities](https://meshmonitoring.com/#usa): 76 directory listings.
+- [Community Articles](https://meshmonitoring.com/#articles): 2 directory listings.
+
+## Full directory
+
+- [Full directory text](https://meshmonitoring.com/llms-full.txt): All 193 listings with their descriptions and actual destination URLs.
+
+These optional text summaries are provided for people and AI tools. They are not an official indexing guarantee or a replacement for the public homepage.

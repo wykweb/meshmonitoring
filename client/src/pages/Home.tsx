@@ -3221,13 +3221,9 @@ function ServiceCard({ card, index }: { card: ServiceCard; index: number }) {
     : false;
 
   return (
-    <div
-      role="link"
-      tabIndex={0}
-      onClick={() => window.open(card.url, "_blank", "noopener,noreferrer")}
-      onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") window.open(card.url, "_blank", "noopener,noreferrer"); }}
+    <article
+      data-resource-id={card.id}
       className={`group block opacity-0 animate-fade-up ${delayClass} cursor-pointer`}
-      aria-label={`Open ${card.title} — ${card.subtitle}`}
     >
       <div
         className={`
@@ -3290,13 +3286,14 @@ function ServiceCard({ card, index }: { card: ServiceCard; index: number }) {
         {card.note && (
           <div className="mb-4 px-3 py-2 rounded-lg bg-white/4 border border-white/6">
             {card.noteUrl ? (
-              <button
-                type="button"
-                onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open(card.noteUrl, "_blank", "noopener,noreferrer"); }}
-                className="mono-label text-sky-400/70 hover:text-sky-300 text-xs underline underline-offset-2 transition-colors duration-150 bg-transparent border-0 p-0"
+              <a
+                href={card.noteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative z-10 mono-label text-sky-400/70 hover:text-sky-300 text-xs underline underline-offset-2 transition-colors duration-150"
               >
                 {card.note}
-              </button>
+              </a>
             ) : (
               <p className="mono-label text-white/40 text-xs">{card.note}</p>
             )}
@@ -3307,13 +3304,14 @@ function ServiceCard({ card, index }: { card: ServiceCard; index: number }) {
         {card.note2 && (
           <div className="mb-4 px-3 py-2 rounded-lg bg-white/4 border border-white/6">
             {card.note2Url ? (
-              <button
-                type="button"
-                onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open(card.note2Url, "_blank", "noopener,noreferrer"); }}
-                className="mono-label text-sky-400/70 hover:text-sky-300 text-xs underline underline-offset-2 transition-colors duration-150 bg-transparent border-0 p-0"
+              <a
+                href={card.note2Url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative z-10 mono-label text-sky-400/70 hover:text-sky-300 text-xs underline underline-offset-2 transition-colors duration-150"
               >
                 {card.note2}
-              </button>
+              </a>
             ) : (
               <p className="mono-label text-white/40 text-xs">{card.note2}</p>
             )}
@@ -3323,27 +3321,32 @@ function ServiceCard({ card, index }: { card: ServiceCard; index: number }) {
         {/* QR code block (optional) */}
         {card.qrCode && card.qrLink && (
           <div className="mb-4 rounded-xl border border-white/8 bg-white/3 p-4 flex flex-col items-center gap-3">
-            <button
-              type="button"
-              onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open(card.qrLink, "_blank", "noopener,noreferrer"); }}
-              className="block bg-transparent border-0 p-0"
+            <a
+              href={card.qrLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative z-10 block"
               title="Scan QR code or click to join YYCMesh radio settings"
             >
               <img
                 src={card.qrCode}
                 alt="YYCMesh radio settings QR code"
+                loading="lazy"
+                width="112"
+                height="112"
                 className="w-28 h-28 rounded-lg"
                 style={{ filter: "invert(1)" }}
               />
-            </button>
+            </a>
             <p className="mono-label text-white/35 text-xs text-center">{card.qrCaption ?? "Scan the QR code or click below to join directly:"}</p>
-            <button
-              type="button"
-              onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open(card.qrLink, "_blank", "noopener,noreferrer"); }}
-              className="mono-label text-xs font-medium px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 hover:text-sky-200 hover:bg-sky-500/25 transition-all duration-150 tracking-widest uppercase"
+            <a
+              href={card.qrLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative z-10 mono-label text-xs font-medium px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 hover:text-sky-200 hover:bg-sky-500/25 transition-all duration-150 tracking-widest uppercase"
             >
               YYCMESH RADIO SETTINGS
-            </button>
+            </a>
           </div>
         )}
 
@@ -3365,75 +3368,50 @@ function ServiceCard({ card, index }: { card: ServiceCard; index: number }) {
                 {new Date(card.verifiedAt).toLocaleDateString('en-CA', { year: 'numeric', month: 'short' })}
               </span>
             )}
-            <span className={`flex items-center gap-1.5 text-xs font-medium transition-colors duration-200 ${openTextStyles[card.badgeColor]}`}>
+            <a
+              href={card.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open ${card.title} — ${card.subtitle}`}
+              className={`flex items-center gap-1.5 text-xs font-medium transition-colors duration-200 after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-sky-400 ${openTextStyles[card.badgeColor]}`}
+            >
               Open
               <svg className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M7 7h10v10" />
                 <path d="M7 17 17 7" />
               </svg>
-            </span>
+            </a>
           </div>
         </div>
       </div>
-    </div>
+    </article>
   );
 }
 
 // ─── Stats bar ────────────────────────────────────────────────────────────────
 
 function StatsBar() {
-  const [count, setCount] = useState(0);
-  const [regionCount, setRegionCount] = useState(0);
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        // Dynamically count unique geographic regions from all service arrays
-        const allCards = [...coreServices, ...communityServices, ...resourceServices, ...usaServices, ...articleServices];
-        const nonGeoExclude = new Set(['Dashboard','Mesh Bot','Python Automation Bot','Open Source Tools','Protocol Bridge','Network Analysis Tool','Network Monitor & Visualizer','Node Information Portal','Community Knowledge Base','Resource Index','Observer Zapp Mobile','Observer WYK0 Bot','YYC MeshCore Map','YYCMesh Community','Ottawa Mesh Community','GTA+ Community Hub','KW / NEOSG2 Region','Northern BC','by MeshNard','Discord Community','map.mt.gt','Meshtastic Network','Your mesh. Your data.','MeshCore','Python + MariaDB','RF Coverage Map']);
-        const geoRegions = new Set(
-          allCards
-            .map(c => c.subtitle)
-            .flatMap(s => {
-              if (s.includes('\u2014')) {
-                const parts = s.split('\u2014');
-                const region = parts[parts.length - 1].trim();
-                const r = region === 'USA' || region === 'Canada' ? parts[0].trim().replace(/^[^a-zA-Z]+/, '') : region;
-                return [r === 'Calgary, AB' ? 'Calgary, Alberta' : r];
-              }
-              // Also capture plain geographic subtitles like "Greater Toronto Area, CA"
-              if (/^[A-Z][^\u2014]+,\s*[A-Z]{2,}$/.test(s.trim())) return [s.trim()];
-              return [];
-            })
-            .filter(r => !nonGeoExclude.has(r))
-        );
-        const serviceTarget = allCards.length;
-        let svc = 0;
-        const svcStep = () => { svc++; setCount(svc); if (svc < serviceTarget) setTimeout(svcStep, 50); };
-        setTimeout(svcStep, 300);
-        const regionTarget = geoRegions.size;
-        let reg = 0;
-        const regStep = () => { reg++; setRegionCount(reg); if (reg < regionTarget) setTimeout(regStep, 60); };
-        setTimeout(regStep, 400);
-      },
-      { threshold: 0.3 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
+  const allCards = [...coreServices, ...communityServices, ...resourceServices, ...usaServices, ...articleServices];
+  const count = allCards.length;
+  const nonGeoExclude = new Set(['Dashboard','Mesh Bot','Python Automation Bot','Open Source Tools','Protocol Bridge','Network Analysis Tool','Network Monitor & Visualizer','Node Information Portal','Community Knowledge Base','Resource Index','Observer Zapp Mobile','Observer WYK0 Bot','YYC MeshCore Map','YYCMesh Community','Ottawa Mesh Community','GTA+ Community Hub','KW / NEOSG2 Region','Northern BC','by MeshNard','Discord Community','map.mt.gt','Meshtastic Network','Your mesh. Your data.','MeshCore','Python + MariaDB','RF Coverage Map']);
+  const regionCount = new Set(allCards.map(c => c.subtitle).flatMap(s => {
+    if (s.includes('\u2014')) {
+      const parts = s.split('\u2014');
+      const region = parts[parts.length - 1].trim();
+      const r = region === 'USA' || region === 'Canada' ? parts[0].trim().replace(/^[^a-zA-Z]+/, '') : region;
+      return [r === 'Calgary, AB' ? 'Calgary, Alberta' : r];
+    }
+    if (/^[A-Z][^\u2014]+,\s*[A-Z]{2,}$/.test(s.trim())) return [s.trim()];
+    return [];
+  }).filter(r => !nonGeoExclude.has(r))).size;
 
   return (
-    <div ref={ref} className="flex flex-wrap items-center justify-center gap-8 py-6 opacity-0 animate-fade-up animation-delay-700">
+    <div className="flex flex-wrap items-center justify-center gap-8 py-6 opacity-0 animate-fade-up animation-delay-700">
       <div className="text-center group relative cursor-default">
         <div className="text-3xl font-800 gradient-text" style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800 }}>
           {count}
         </div>
-        <div className="mono-label text-white/40 mt-1">Active Services</div>
+        <div className="mono-label text-white/40 mt-1">Listed Resources</div>
         {/* Breakdown tooltip */}
         <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-52 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-50">
           <div className="rounded-xl border border-white/10 bg-[oklch(0.13_0.01_265)] shadow-2xl p-3 text-left">
@@ -3443,6 +3421,7 @@ function StatsBar() {
               { label: 'Community',    count: communityServices.length,  color: 'text-cyan-400' },
               { label: 'Resources',    count: resourceServices.length,   color: 'text-amber-400' },
               { label: 'USA',          count: usaServices.length,        color: 'text-rose-400' },
+              { label: 'Articles',     count: articleServices.length,    color: 'text-orange-400' },
             ] as const).map(row => (
               <div key={row.label} className="flex items-center justify-between py-0.5">
                 <span className="text-white/50 text-xs">{row.label}</span>
@@ -3451,7 +3430,7 @@ function StatsBar() {
             ))}
             <div className="mt-2 pt-2 border-t border-white/8 flex items-center justify-between">
               <span className="text-white/30 text-xs">Total</span>
-              <span className="mono-label text-xs font-semibold text-white/70">{coreServices.length + communityServices.length + resourceServices.length + usaServices.length}</span>
+              <span className="mono-label text-xs font-semibold text-white/70">{count}</span>
             </div>
           </div>
           <div className="w-2 h-2 bg-[oklch(0.13_0.01_265)] border-r border-b border-white/10 rotate-45 mx-auto -mt-1" />
@@ -3699,7 +3678,11 @@ export default function Home() {
   const firehoseCanada = coreServices.filter(c => c.badge === 'Firehose').length;
   const mapCanada      = coreServices.filter(c => c.badge !== 'Chat' && c.badge !== 'Firehose').length;
   const potatoMeshCanada = coreServices.filter(c => c.id === 'potatomesh' || c.id === 'potatomesh-yyc').length;
-  const albertaMeshCanada = coreServices.filter(c => ['alberta-meshcore', 'calgary-meshcore', 'edmonton-meshcore', 'yegmesh', 'waev-app', 'meshrank-net', 'corecomms-net', 'meshcore-canada-forums'].includes(c.id)).length;
+  const albertaCanadaCards = coreServices.filter(c => ['alberta-meshcore', 'calgary-meshcore', 'edmonton-meshcore', 'yegmesh', 'waev-app', 'meshrank-net', 'corecomms-net', 'meshcore-canada-forums'].includes(c.id));
+  const albertaMeshCanada = albertaCanadaCards.length;
+  const dedicatedCanadaIds = new Set([...coreServices.filter(c => c.id === 'potatomesh' || c.id === 'potatomesh-yyc'), ...albertaCanadaCards].map(c => c.id));
+  const firehoseGroupCanada = coreServices.filter(c => c.badge === 'Firehose' && !dedicatedCanadaIds.has(c.id)).length;
+  const mapGroupCanada = coreServices.filter(c => c.badge !== 'Chat' && c.badge !== 'Firehose' && !dedicatedCanadaIds.has(c.id)).length;
 
   // Copy-link anchor state
   const [copiedAnchor, setCopiedAnchor] = useState<string | null>(null);
@@ -3797,7 +3780,7 @@ export default function Home() {
               <span className="text-white/15 text-xs select-none">|</span>
               <a href="#canada-firehose" className="mono-label text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded-md transition-all duration-200 text-blue-400/70 hover:text-blue-300 hover:bg-blue-500/10 flex items-center gap-1">
                 Firehose
-                {firehoseCanada > 0 && <span className="inline-flex items-center justify-center h-3.5 min-w-3.5 px-1 rounded-full bg-blue-500/25 border border-blue-500/40 text-blue-200 text-[8px] font-bold leading-none">{firehoseCanada}</span>}
+                {firehoseGroupCanada > 0 && <span className="inline-flex items-center justify-center h-3.5 min-w-3.5 px-1 rounded-full bg-blue-500/25 border border-blue-500/40 text-blue-200 text-[8px] font-bold leading-none">{firehoseGroupCanada}</span>}
               </a>
               <a href="#canada-chat" className="mono-label text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded-md transition-all duration-200 text-cyan-400/70 hover:text-cyan-300 hover:bg-cyan-500/10 flex items-center gap-1">
                 Chat
@@ -3805,7 +3788,7 @@ export default function Home() {
               </a>
               <a href="#canada-maps" className="mono-label text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded-md transition-all duration-200 text-violet-400/70 hover:text-violet-300 hover:bg-violet-500/10 flex items-center gap-1">
                 Maps
-                {mapCanada > 0 && <span className="inline-flex items-center justify-center h-3.5 min-w-3.5 px-1 rounded-full bg-violet-500/25 border border-violet-500/40 text-violet-200 text-[8px] font-bold leading-none">{mapCanada}</span>}
+                {mapGroupCanada > 0 && <span className="inline-flex items-center justify-center h-3.5 min-w-3.5 px-1 rounded-full bg-violet-500/25 border border-violet-500/40 text-violet-200 text-[8px] font-bold leading-none">{mapGroupCanada}</span>}
               </a>
               <a href="#canada-potatomesh" className="mono-label text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded-md transition-all duration-200 text-amber-400/70 hover:text-amber-300 hover:bg-amber-500/10 flex items-center gap-1">
                 PotatoMesh
@@ -4192,6 +4175,16 @@ export default function Home() {
         )}
       </header>
 
+      <main id="main-content">
+      <noscript>
+        <nav aria-label="Directory sections" className="container pt-20 flex flex-wrap justify-center gap-4 text-sm text-sky-300">
+          <a href="#canada">Canada</a>
+          <a href="#community">Community</a>
+          <a href="#resources">Resources</a>
+          <a href="#usa">USA</a>
+          <a href="#articles">Articles</a>
+        </nav>
+      </noscript>
       {/* ── Hero ── */}
       <section className="relative min-h-[80vh] flex flex-col items-center justify-center pt-16 overflow-hidden">
         <div
@@ -4226,6 +4219,10 @@ export default function Home() {
             <img
               src="https://d2xsxph8kpxj0f.cloudfront.net/310519663459784497/HNPJdRREoZxPBHo4cuB8dc/meshmonitoring-logo_2abe0e44.png"
               alt="MeshMonitoring.com — Bearspaw Den"
+              width="176"
+              height="176"
+              fetchPriority="high"
+              decoding="async"
               className="w-36 h-36 sm:w-44 sm:h-44 rounded-full object-cover ring-2 ring-green-500/30 shadow-[0_0_48px_rgba(34,197,94,0.15)]"
             />
           </div>
@@ -4592,7 +4589,7 @@ export default function Home() {
       </section>
 
       {/* ── Search Bar ── */}
-      <div className="sticky top-16 z-40 border-b border-white/6" style={{ background: "oklch(0.10 0.008 265 / 0.92)", backdropFilter: "blur(16px)" }}>
+      <div className="js-only sticky top-16 z-40 border-b border-white/6" style={{ background: "oklch(0.10 0.008 265 / 0.92)", backdropFilter: "blur(16px)" }}>
         <div className="container py-3">
           <div className="flex items-center gap-3">
             <div className="relative flex-1 max-w-xl">
@@ -4751,9 +4748,11 @@ export default function Home() {
 {(() => {
             const potatoCards   = filteredCore.filter(c => c.id === 'potatomesh' || c.id === 'potatomesh-yyc');
             const albertaCards  = filteredCore.filter(c => ['alberta-meshcore', 'calgary-meshcore', 'edmonton-meshcore', 'yegmesh', 'waev-app', 'meshrank-net', 'corecomms-net', 'meshcore-canada-forums'].includes(c.id));
-            const firehoseCards = filteredCore.filter(c => c.badge === 'Firehose' && c.id !== 'potatomesh' && c.id !== 'potatomesh-yyc');
-            const chatCards     = filteredCore.filter(c => c.badge === 'Chat');
-            const mapCards      = filteredCore.filter(c => c.badge !== 'Firehose' && c.badge !== 'Chat');
+            const dedicatedIds  = new Set([...potatoCards, ...albertaCards].map(c => c.id));
+            const remainingCore = filteredCore.filter(c => !dedicatedIds.has(c.id));
+            const firehoseCards = remainingCore.filter(c => c.badge === 'Firehose');
+            const chatCards     = remainingCore.filter(c => c.badge === 'Chat');
+            const mapCards      = remainingCore.filter(c => c.badge !== 'Firehose' && c.badge !== 'Chat');
 
             const CaSubGroup = ({ label, color, cards, startIdx, href, anchorId }: { label: string; color: string; cards: typeof filteredCore; startIdx: number; href?: string; anchorId?: string }) => {
               if (cards.length === 0) return null;
@@ -4887,6 +4886,8 @@ export default function Home() {
             const corescopeCanadaIds = ["corescope-swbc", "corescope-meshcore-ca-live", "corescope-cartolive-canada"];
             const corescopeUSAIds    = ["corescope-sfbay", "corescope-tennmesh", "corescope-boston", "corescope-cascadia", "corescope-wcmesh", "corescope-letsmesh", "corescope-letsmesh-forum", "corescope-nebraskamesh"];
             const meshcoreAnalyzerIds = [...corescopeCanadaIds, ...corescopeUSAIds];
+            const groupedCommunityIds = new Set([...canadaverseIds, ...regionalIds, ...cedarMeshIds, ...meshcoreCanadaIds, ...canadaverseExtIds, ...beaconIds, ...krabsLagoonIds, ...socialIds, ...yycCorescopeIds, ...meshcoreAnalyzerIds]);
+            const otherCommunityIds = communityServices.filter(c => !groupedCommunityIds.has(c.id)).map(c => c.id);
 
             const SubGrp = ({ label, color, ids, startIdx, href, anchorId }: { label: string; color: string; ids: string[]; startIdx: number; href?: string; anchorId?: string }) => {
               const cards = ids.map(id => communityServices.find(c => c.id === id)).filter(Boolean) as typeof communityServices;
@@ -4956,6 +4957,7 @@ export default function Home() {
                 <SubGrp label="CoreScope Analyzers — Canada" color="rose" anchorId="community-corescope-canada" ids={corescopeCanadaIds} startIdx={canadaverseIds.length + regionalIds.length + cedarMeshIds.length + meshcoreCanadaIds.length + canadaverseExtIds.length + krabsLagoonIds.length + beaconIds.length + yycCorescopeIds.length} href="https://live.meshcore.ca/#/live" />
                 <SubGrp label="CoreScope Analyzers — USA" color="rose" anchorId="community-corescope-usa" ids={corescopeUSAIds} startIdx={canadaverseIds.length + regionalIds.length + cedarMeshIds.length + meshcoreCanadaIds.length + canadaverseExtIds.length + krabsLagoonIds.length + beaconIds.length + yycCorescopeIds.length + corescopeCanadaIds.length} href="https://live.meshcore.ca/#/live" />
                 <SubGrp label="Social &amp; Chat"     color="sky"     anchorId="community-social"      ids={socialIds}              startIdx={canadaverseIds.length + regionalIds.length + cedarMeshIds.length + meshcoreCanadaIds.length + canadaverseExtIds.length + krabsLagoonIds.length + beaconIds.length + yycCorescopeIds.length + meshcoreAnalyzerIds.length} />
+                <SubGrp label="More Community Resources" color="cyan" anchorId="community-other" ids={otherCommunityIds} startIdx={communityServices.length - otherCommunityIds.length} />
               </>
             );
           })()}
@@ -5134,8 +5136,8 @@ export default function Home() {
             const nebraskaCards       = filteredUSA.filter(c => nebraskaIds.includes(c.id));
             const meshCommunityCards  = filteredUSA.filter(c => c.badge === "Community" && !allGroupedIds.includes(c.id));
             const meshViewCards       = filteredUSA.filter(c => c.badge !== "MeshMonitor" && c.badge !== "MeshInfo" && c.badge !== "Community" && !allGroupedIds.includes(c.id));
-            const meshMonitorCards    = filteredUSA.filter(c => c.badge === "MeshMonitor");
-            const meshInfoCards       = filteredUSA.filter(c => c.badge === "MeshInfo");
+            const meshMonitorCards    = filteredUSA.filter(c => c.badge === "MeshMonitor" && !allGroupedIds.includes(c.id));
+            const meshInfoCards       = filteredUSA.filter(c => c.badge === "MeshInfo" && !allGroupedIds.includes(c.id));
 
             const USASubGroup = ({ label, color, linkHref, anchorId, cards, startIdx }: { label: string; color: string; linkHref?: string; anchorId?: string; cards: typeof filteredUSA; startIdx: number }) => {
               if (cards.length === 0) return null;
@@ -5363,12 +5365,17 @@ export default function Home() {
                 src="https://d2xsxph8kpxj0f.cloudfront.net/310519663459784497/HNPJdRREoZxPBHo4cuB8dc/meshmonitoring-logo_2abe0e44.png"
                 alt="MeshMonitoring.com — Bearspaw Den"
                 title="MeshMonitoring.com — Bearspaw Den, Calgary AB"
+                loading="lazy"
+                decoding="async"
+                width="224"
+                height="224"
                 className="w-48 h-48 sm:w-56 sm:h-56 rounded-full object-cover ring-2 ring-green-500/20 shadow-[0_0_64px_rgba(34,197,94,0.10)] opacity-90 hover:opacity-100 hover:ring-green-500/40 hover:shadow-[0_0_80px_rgba(34,197,94,0.20)] transition-all duration-500"
               />
             </div>
           </div>
         </div>
       </section>
+      </main>
 
       {/* ── Footer ── */}
       <footer className="border-t border-white/6 pt-8 pb-6">

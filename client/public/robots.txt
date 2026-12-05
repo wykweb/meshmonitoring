@@ -1,4 +1,21 @@
+# Public search and AI crawler access is intentionally open.
+# This also permits the named model-training crawlers; training access is
+# independent of eligibility for search results or AI citations.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: Google-Extended
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
 User-agent: *
+Disallow: /__manus__/
 Allow: /
 
 Sitemap: https://meshmonitoring.com/sitemap.xml

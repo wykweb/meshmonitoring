@@ -1,229 +1,200 @@
 #!/usr/bin/env node
 /**
- * generate-readme.mjs
- *
- * Parses all ServiceCard arrays from client/src/pages/Home.tsx and
- * regenerates the "## Listed Resources" section of README.md.
- *
- * Run:  node scripts/generate-readme.mjs
- *
- * The script is idempotent — it only rewrites the block between
- * the "## Listed Resources" heading and the next "---" separator,
- * leaving the rest of README.md untouched.
+ * Regenerate only README.md's Listed Resources block from Home.tsx.
+ * Run: node scripts/generate-readme.mjs
+ * Card data uses the shared TypeScript AST extractor; group memberships are
+ * read from the same source rather than copied IDs or hardcoded line ranges.
  */
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import ts from "./typescript-runtime.mjs";
+import { extractServiceArrays } from "./seo-data.mjs";
 
-import { readFileSync, writeFileSync } from "fs";
-import { fileURLToPath } from "url";
-import { dirname, join } from "path";
-
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const ROOT = join(__dirname, "..");
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const HOME_TSX = join(ROOT, "client/src/pages/Home.tsx");
-const README   = join(ROOT, "README.md");
+const README = join(ROOT, "README.md");
+const source = ts.createSourceFile(HOME_TSX, readFileSync(HOME_TSX, "utf8"), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+const pools = extractServiceArrays(HOME_TSX);
+const allCards = Object.values(pools).flat();
+const declarations = new Map();
 
-// ─── 1. Extract card arrays from Home.tsx ─────────────────────────────────────
-const src = readFileSync(HOME_TSX, "utf8");
-
-/**
- * Pull all ServiceCard objects out of the source text.
- * We match each object literal between `{` and the matching `},` that
- * follows a card-shaped block (must contain `id:` and `url:` fields).
- */
-function extractCards(source) {
-  const cards = [];
-  // Match each object block inside the array literals
-  const blockRe = /\{\s*\n(?:[^{}]|\{[^{}]*\})*?\}/gs;
-  let m;
-  while ((m = blockRe.exec(source)) !== null) {
-    const block = m[0];
-    if (!block.includes("id:") || !block.includes("url:")) continue;
-
-    const get = (key) => {
-      // Match  key: "value"  or  key: 'value'  (single or double quotes, no template literals)
-      const re = new RegExp(`${key}:\\s*["']([^"'\\n]+)["']`);
-      const hit = block.match(re);
-      return hit ? hit[1] : null;
-    };
-
-    const id    = get("id");
-    const title = get("title");
-    const url   = get("url");
-    const badge = get("badge");
-    const subtitle = get("subtitle");
-    const description = get("description");
-    const tag   = get("tag");
-    const note  = get("note");
-
-    if (!id || !title || !url) continue;
-    cards.push({ id, title, subtitle, description, url, badge, tag, note });
+function visit(node) {
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.initializer) {
+    const entries = declarations.get(node.name.text) || [];
+    entries.push(node.initializer);
+    declarations.set(node.name.text, entries);
   }
-  return cards;
+  ts.forEachChild(node, visit);
+}
+visit(source);
+
+// Repeated named lists are allowed only when their memberships are identical.
+function readMembership(name, extract) {
+  const initializers = declarations.get(name);
+  if (!initializers?.length) throw new Error(`Missing Home.tsx group definition: ${name}`);
+  const lists = initializers.map(extract);
+  if (lists.some(ids => JSON.stringify(ids) !== JSON.stringify(lists[0]))) {
+    throw new Error(`Conflicting Home.tsx group definitions: ${name}`);
+  }
+  if (new Set(lists[0]).size !== lists[0].length) throw new Error(`Duplicate IDs in group definition: ${name}`);
+  return lists[0];
 }
 
-const allCards = extractCards(src);
-
-// ─── 2. Build a lookup map id → card ──────────────────────────────────────────
-const byId = {};
-for (const c of allCards) byId[c.id] = c;
-
-// ─── 3. Section definitions (mirrors the rendering logic in Home.tsx) ──────────
-// Each section has a heading and either:
-//   ids: string[]  — explicit ordered list of card IDs
-//   badge: string  — pick all cards with this badge from a given pool
-//   pool: string   — "core" | "resource" | "community" | "usa" | "article"
-
-// Helper: extract IDs from a named array in the source
-function extractIds(varName) {
-  const re = new RegExp(`const ${varName}\\s*=\\s*\\[([^\\]]+)\\]`);
-  const m = src.match(re);
-  if (!m) return [];
-  return [...m[1].matchAll(/["']([^"']+)["']/g)].map(x => x[1]);
+function groupIds(name) {
+  return readMembership(name, node => {
+    if (!ts.isArrayLiteralExpression(node)) throw new Error(`${name} must be a literal ID array`);
+    return node.elements.map(element => {
+      if (!ts.isStringLiteral(element)) throw new Error(`${name} contains a non-literal ID`);
+      return element.text;
+    });
+  });
 }
 
-// Pool arrays (by line range)
-function extractPool(startLine, endLine) {
-  const lines = src.split("\n");
-  const chunk = lines.slice(startLine - 1, endLine).join("\n");
-  return extractCards(chunk);
+function isCardId(node) {
+  return ts.isPropertyAccessExpression(node) && node.name.text === "id";
 }
 
-// Approximate line ranges (from grep output above)
-const corePool      = extractPool(245,  654);
-const resourcePool  = extractPool(655,  951);
-const communityPool = extractPool(952,  1723);
-const usaPool       = extractPool(1724, 2779);
-const articlePool   = extractPool(2780, 2830);
-
-// Sub-group ID lists (from the rendering block)
-const canadaverseIds      = extractIds("canadaverseIds")      .length ? extractIds("canadaverseIds")      : ["yyc-custom-mesh","canadaverse-dashboard","canadaverse-meshinfo","canadaverse-node-map","canadaverse-wiki","canadaverse-links"];
-const meshcoreCanadaIds   = ["meshcore-ca-hub","corescope-home","corescope-live","corescope-map","corescope-channels","corescope-observers","beacon-meshcore-ca"];
-const canadaverseExtIds   = ["waterloo-meshview","waterloo-meshsense","canadaverse-adsb","canadaverse-meshmon","canadaverse-release-radar","beacon-canadaverse"];
-const krabsLagoonIds      = ["krabs-lagoon","krabs-lagoon-room"];
-const yycCorescopeIds     = ["corescope-yyc-live","corescope-yyc-map","corescope-yyc-observers"];
-const meshcoreAnalyzerIds = ["corescope-sfbay","corescope-tennmesh","corescope-boston","corescope-cascadia","corescope-swbc","corescope-wcmesh","corescope-letsmesh","corescope-letsmesh-forum","corescope-meshcore-ca-live","corescope-cartolive-canada"];
-
-const newYorkIds      = ["new-york-mesh","nyme-sh","cnymesh","nyc-mesh-wifi","mesh-ny-chat"];
-const adjacentNYIds   = ["buffalora-snydermesh","discord-buffalo-ny","upstatemesh","discord-capital-region-ny","discord-long-island-ny","discord-rochester-ny","kaatskills-mesh","hudson-hams-discord","discord-westchester-ny"];
-const midAtlanticIds  = ["cnjmesh","forest-edge-nj","ctmesh","ctmesh-discord","phillymesh","philly-radio-discord","discord-philly-pa","delaware-mesh","wpamesh","western-pa-mesh"];
-const newEnglandIds   = ["bostonmesh","discord-ma-meshtastic","rimesh","vtmesh"];
-const pnwIds          = ["oregon-mesh","central-oregon-mesh","washington-mesh"];
-const floridaIds      = ["south-florida-mesh","tampa-bay-mesh","are-you-meshing-with-us","florida-mesh-discord","florida-mesh-chat","florida-mesh-firehose","florida-mesh-map"];
-const southeastIds    = ["tennmesh","tennmesh-corescope","ncmesh","georgia-mesh-community","north-georgia-mesh","north-georgia-mesh-chat"];
-const texasIds        = ["ntxmesh","austin-mesh","central-texas-mesh-discord","cypress-texas-mesh"];
-const nevadaIds       = ["lasmesh-community","lasmesh-discord","lasmesh-meshbot-dashboard","lasmesh-nodes"];
-
-const allGroupedUSA = new Set([...newYorkIds,...adjacentNYIds,...midAtlanticIds,...newEnglandIds,...pnwIds,...floridaIds,...southeastIds,...texasIds,...nevadaIds]);
-
-// Community sub-group IDs (to exclude from catch-all)
-const allGroupedCommunity = new Set([...canadaverseIds,...meshcoreCanadaIds,...canadaverseExtIds,...krabsLagoonIds,...yycCorescopeIds,...meshcoreAnalyzerIds]);
-
-// ─── 4. Helpers ───────────────────────────────────────────────────────────────
-function idsToRows(ids, pool) {
-  // Prefer byId lookup (covers all pools), fall back to pool search
-  return ids
-    .map(id => byId[id] || pool.find(c => c.id === id))
-    .filter(Boolean);
+// Canada's dedicated groups currently use filter callbacks rather than named
+// ID arrays. Read their literal .includes(c.id) / c.id === "..." memberships.
+function filterIds(name) {
+  return readMembership(name, node => {
+    if (!ts.isCallExpression(node) || !ts.isPropertyAccessExpression(node.expression) || node.expression.name.text !== "filter") {
+      throw new Error(`${name} must be a filter expression`);
+    }
+    const ids = [];
+    function collect(child) {
+      if (ts.isBinaryExpression(child) && child.operatorToken.kind === ts.SyntaxKind.EqualsEqualsEqualsToken) {
+        if (isCardId(child.left) && ts.isStringLiteral(child.right)) ids.push(child.right.text);
+        else if (isCardId(child.right) && ts.isStringLiteral(child.left)) ids.push(child.left.text);
+      }
+      if (ts.isCallExpression(child) && ts.isPropertyAccessExpression(child.expression) && child.expression.name.text === "includes" && isCardId(child.arguments[0])) {
+        const array = child.expression.expression;
+        if (!ts.isArrayLiteralExpression(array) || array.elements.some(element => !ts.isStringLiteral(element))) {
+          throw new Error(`${name} must use literal ID memberships`);
+        }
+        ids.push(...array.elements.map(element => element.text));
+      }
+      ts.forEachChild(child, collect);
+    }
+    collect(node);
+    if (!ids.length) throw new Error(`No literal ID memberships found in ${name}`);
+    return ids;
+  });
 }
 
-function poolExcluding(pool, excludeSet) {
-  return pool.filter(c => !excludeSet.has(c.id));
+// Escape literal data rather than truncating on quotes, pipes, or apostrophes.
+function cell(value = "") {
+  return String(value).replace(/[\\`*_[\]<>|]/g, "\\$&").replace(/\r\n|\r|\n/g, "<br>");
+}
+function link(card) {
+  const label = card.tag || new URL(card.url).hostname.replace(/^www\./, "");
+  const url = card.url.replace(/[\s<>()[\]|]/g, character => encodeURIComponent(character));
+  return `[${cell(label)}](${url})`;
+}
+function cardRow(card, article = false) {
+  const values = [cell(card.title), link(card)];
+  if (article) values.push(cell(card.note || ""));
+  values.push(cell(card.description || card.subtitle || ""));
+  return `| ${values.join(" | ")} |`;
 }
 
-function cardRow(c) {
-  const display = c.tag || new URL(c.url).hostname.replace(/^www\./, "");
-  return `| ${c.title} | [${display}](${c.url}) | ${c.description || c.subtitle || ""} |`;
+const sections = [];
+const assigned = new Map(Object.keys(pools).map(key => [key, new Set()]));
+function addSection(poolName, heading, cards, article = false) {
+  if (!cards.length) return;
+  const pool = new Map(pools[poolName].map(card => [card.id, card]));
+  const seen = assigned.get(poolName);
+  for (const card of cards) {
+    if (pool.get(card.id) !== card) throw new Error(`Cross-pool card in ${heading}: ${card.id}`);
+    if (seen.has(card.id)) throw new Error(`Card listed more than once in ${poolName}: ${card.id}`);
+    seen.add(card.id);
+  }
+  sections.push({ poolName, heading, cards, article });
+}
+function addIds(poolName, heading, ids, sourceOrder = false) {
+  const pool = pools[poolName];
+  const byId = new Map(pool.map(card => [card.id, card]));
+  // A group can reference an ID absent from this pool (e.g. a community
+  // analyzer referenced by a USA region). Never resolve it in another pool.
+  const cards = sourceOrder ? pool.filter(card => ids.includes(card.id)) : ids.map(id => byId.get(id)).filter(Boolean);
+  addSection(poolName, heading, cards);
+}
+function unassigned(poolName) {
+  return pools[poolName].filter(card => !assigned.get(poolName).has(card.id));
 }
 
-function section(heading, cards, cols = ["Service","URL","Description"]) {
-  if (!cards || cards.length === 0) return "";
-  const header = `### ${heading}\n\n| ${cols.join(" | ")} |\n|${"---|".repeat(cols.length)}\n`;
-  return header + cards.map(cardRow).join("\n") + "\n";
+addIds("coreServices", "Canada — PotatoMesh", filterIds("potatoCards"), true);
+addIds("coreServices", "Canada — Alberta MeshCore", filterIds("albertaCards"), true);
+const remainingCore = unassigned("coreServices");
+addSection("coreServices", "Canada — Firehose Feeds", remainingCore.filter(card => card.badge === "Firehose"));
+addSection("coreServices", "Canada — Chat Streams", remainingCore.filter(card => card.badge === "Chat"));
+addSection("coreServices", "Canada — Maps & Analysis", remainingCore.filter(card => !["Firehose", "Chat"].includes(card.badge)));
+
+const communityGroups = [
+  ["Canadaverse Network", "canadaverseIds"],
+  ["Regional Communities", "regionalIds"],
+  ["CedarMesh — GTA+", "cedarMeshIds"],
+  ["MeshCore Canada", "meshcoreCanadaIds"],
+  ["Canadaverse Extended", "canadaverseExtIds"],
+  ["Krabs Lagoon", "krabsLagoonIds"],
+  ["MeshCore Beacon", "beaconIds"],
+  ["YYC Calgary — CoreScope", "yycCorescopeIds"],
+  ["CoreScope Analyzers — Canada", "corescopeCanadaIds"],
+  ["CoreScope Analyzers — USA", "corescopeUSAIds"],
+  ["Social & Chat", "socialIds"],
+];
+for (const [heading, name] of communityGroups) addIds("communityServices", heading, groupIds(name));
+addSection("communityServices", "More Community Resources", unassigned("communityServices"));
+
+addSection("resourceServices", "Mesh Tools & Resources", pools.resourceServices);
+
+const usaGroups = [
+  ["New York Networks", "newYorkIds"],
+  ["Adjacent NY Meshes", "adjacentNYIds"],
+  ["Mid-Atlantic — PA / NJ / CT / DE", "midAtlanticIds"],
+  ["New England", "newEnglandIds"],
+  ["Pacific Northwest", "pnwIds"],
+  ["Florida — Are You Meshing With Us?", "floridaIds"],
+  ["Southeast USA — TN / NC / GA", "southeastIds"],
+  ["Texas", "texasIds"],
+  ["Nevada — Las Vegas", "nevadaIds"],
+  ["Nebraska", "nebraskaIds"],
+];
+for (const [heading, name] of usaGroups) addIds("usaServices", `USA — ${heading}`, groupIds(name), true);
+const remainingUSA = unassigned("usaServices");
+addSection("usaServices", "USA — Community Hubs", remainingUSA.filter(card => card.badge === "Community"));
+addSection("usaServices", "USA — MeshView & Map Viewers", remainingUSA.filter(card => !["MeshMonitor", "MeshInfo", "Community"].includes(card.badge)));
+addSection("usaServices", "USA — MeshMonitor Instances", remainingUSA.filter(card => card.badge === "MeshMonitor"));
+addSection("usaServices", "USA — MeshInfo Instances", remainingUSA.filter(card => card.badge === "MeshInfo"));
+
+addSection("articleServices", "Community Articles", pools.articleServices, true);
+
+// Validate real emitted rows, not just the number of objects extracted.
+const emitted = sections.flatMap(section => section.cards);
+if (new Set(allCards.map(card => card.id)).size !== allCards.length) throw new Error("Duplicate source card IDs");
+if (new Set(emitted.map(card => card.id)).size !== emitted.length) throw new Error("Duplicate README card rows");
+for (const [poolName, cards] of Object.entries(pools)) {
+  const missing = cards.filter(card => !assigned.get(poolName).has(card.id));
+  if (missing.length) throw new Error(`Missing README rows in ${poolName}: ${missing.map(card => card.id).join(", ")}`);
 }
+if (emitted.length !== allCards.length) throw new Error(`README row count ${emitted.length} differs from source ${allCards.length}`);
 
-// ─── 5. Build the Listed Resources block ──────────────────────────────────────
-const parts = [];
+const blocks = sections.map(({ heading, cards, article }) => {
+  const columns = article ? ["Article", "URL", "Author", "Description"] : ["Service", "URL", "Description"];
+  return `### ${heading}\n\n| ${columns.join(" | ")} |\n|${"---|".repeat(columns.length)}\n${cards.map(card => cardRow(card, article)).join("\n")}\n`;
+});
+const listedResourcesBlock = `## Listed Resources\n\n${blocks.join("\n")}\n`;
+const tableRows = listedResourcesBlock.split("\n").filter(line => line.startsWith("| "));
+if (tableRows.length - sections.length !== allCards.length) throw new Error("Rendered Markdown row coverage failed");
 
-// Canada Core (coreServices)
-parts.push(section("YYC, Canada & USA Monitoring", corePool));
-
-// Community sub-groups
-parts.push(section("Canadaverse Network",              idsToRows(canadaverseIds, communityPool)));
-parts.push(section("Regional Communities",             poolExcluding(communityPool, allGroupedCommunity).filter(c => !canadaverseIds.includes(c.id) && c.badge !== "CoreScope" && c.badge !== "Social")));
-parts.push(section("MeshCore Canada",                  idsToRows(meshcoreCanadaIds, communityPool)));
-parts.push(section("Canadaverse Extended",             idsToRows(canadaverseExtIds, communityPool)));
-parts.push(section("Krabs Lagoon",                     idsToRows(krabsLagoonIds, communityPool)));
-parts.push(section("YYC Calgary — CoreScope",          idsToRows(yycCorescopeIds, communityPool)));
-parts.push(section("MeshCore Analyzers — CoreScope",   idsToRows(meshcoreAnalyzerIds, communityPool)));
-
-// Social
-const socialCards = communityPool.filter(c => c.badge === "Social" || c.badge === "Discord" || c.badge === "Telegram");
-parts.push(section("Chat Groups & Social", socialCards, ["Platform","URL","Description"]));
-
-// Resources
-parts.push(section("Mesh Tools & Resources", resourcePool));
-
-// USA sub-groups
-parts.push(section("USA — Dashboards",                 usaPool.filter(c => c.badge === "Dashboard")));
-parts.push(section("USA — MeshView & Map Viewers",     usaPool.filter(c => c.badge === "MeshView")));
-parts.push(section("USA — Pacific Northwest",          idsToRows(pnwIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — New England",                idsToRows(newEnglandIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Mid-Atlantic (PA / NJ / CT / DE)", idsToRows(midAtlanticIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Adjacent Meshes (NY)",       idsToRows(adjacentNYIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — New York Networks",          idsToRows(newYorkIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Southeast (TN / NC / GA)",   idsToRows(southeastIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Texas",                      idsToRows(texasIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Nevada / Las Vegas",         idsToRows(nevadaIds, usaPool), ["Service","URL","Region"]));
-parts.push(section("USA — Florida",                    idsToRows(floridaIds, usaPool), ["Service","URL","Region"]));
-
-// USA catch-all community hubs (not in any named sub-group)
-const usaCatchAll = poolExcluding(usaPool, allGroupedUSA).filter(c => !["Dashboard","MeshView","MeshMonitor","MeshInfo"].includes(c.badge));
-parts.push(section("USA — Community Hubs",             usaCatchAll, ["Service","URL","Region"]));
-
-parts.push(section("USA — MeshInfo Instances",         usaPool.filter(c => c.badge === "MeshInfo"), ["Service","URL","Region"]));
-parts.push(section("USA — MeshMonitor Instances",      usaPool.filter(c => c.badge === "MeshMonitor"), ["Service","URL","Region","Network"]));
-
-// Articles — custom row formatter to include Author from note field
-if (articlePool.length > 0) {
-  const header = `### Community Articles\n\n| Article | URL | Author | Description |\n|---|---|---|---|\n`;
-  const rows = articlePool.map(c => {
-    const display = c.tag || new URL(c.url).hostname.replace(/^www\./, "");
-    const author = c.note || "";
-    return `| ${c.title} | [${display}](${c.url}) | ${author} | ${c.description || c.subtitle || ""} |`;
-  }).join("\n");
-  parts.push(header + rows + "\n");
-}
-
-const listedResourcesBlock =
-  "## Listed Resources\n\n" +
-  parts.filter(Boolean).join("\n") +
-  "\n";
-
-// ─── 6. Splice into README.md ─────────────────────────────────────────────────
 const readme = readFileSync(README, "utf8");
-
-// Find the "## Listed Resources" heading and the next "---" separator after it
-const startMarker = "## Listed Resources";
-const endMarker   = "\n---\n\n## Submit a Resource";
-
-const startIdx = readme.indexOf(startMarker);
-if (startIdx === -1) {
-  console.error("Could not find '## Listed Resources' in README.md");
-  process.exit(1);
-}
-
-// Find the first "---" that comes AFTER the Listed Resources heading
-const endIdx = readme.indexOf(endMarker, startIdx);
-if (endIdx === -1) {
-  console.error("Could not find closing '---' after Listed Resources in README.md");
-  process.exit(1);
-}
-
-const before = readme.slice(0, startIdx);
-const after  = "\n---\n\n## Submit a Resource" + readme.slice(endIdx + endMarker.length);
-
-const updated = before + listedResourcesBlock + after;
-writeFileSync(README, updated, "utf8");
-
-// Count cards written
-const totalCards = allCards.length;
-console.log(`✅  README.md updated — ${totalCards} cards across all sections.`);
+const startMarker = "## Listed Resources\n";
+const endMarker = "\n---\n\n## Submit a Resource";
+const start = readme.indexOf(startMarker);
+const end = readme.indexOf(endMarker, start);
+if (start === -1 || end === -1) throw new Error("README Listed Resources block markers not found");
+if (readme.indexOf(startMarker, start + startMarker.length) !== -1) throw new Error("Multiple Listed Resources blocks in README");
+const updated = readme.slice(0, start) + listedResourcesBlock + readme.slice(end);
+if (updated !== readme) writeFileSync(README, updated, "utf8");
+console.log(`README.md ${updated === readme ? "unchanged" : "updated"} — ${emitted.length} unique card rows across ${sections.length} groups (${Object.entries(pools).map(([name, cards]) => `${name}: ${cards.length}`).join(", ")}).`);

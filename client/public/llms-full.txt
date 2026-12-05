@@ -1,0 +1,1968 @@
+# MeshMonitoring — Full Resource Directory
+
+Homepage: https://meshmonitoring.com/
+
+Community directory of Meshtastic and MeshCore monitoring feeds, maps, dashboards, software, regional communities, and articles in Canada, the USA, and beyond.
+
+This file is generated from the same five resource arrays used by the homepage. It contains 193 listings. Destination services are operated independently and can change or become unavailable; listing is not an endorsement, affiliation, or uptime guarantee. The descriptions below are the directory's descriptions, not independent verification of service claims. This optional text summary is for human and AI reference and does not guarantee indexing.
+
+## Canada Core Services (38 listings)
+
+Homepage section: https://meshmonitoring.com/#canada
+
+### PotatoMesh
+
+- Resource ID: potatomesh
+- Location or context: Federated Node Dashboard — Meshtastic & MeshCore
+- Category: Firehose
+- URL: https://potato.meshradionetworks.com/
+
+A federated, Meshtastic & MeshCore node dashboard for your local community. No MQTT clutter, just local LoRa. Self-hostable community dashboard that federates with other PotatoMesh instances across Canada and the USA.
+
+Note: Open PotatoMesh — https://potato.meshradionetworks.com/
+
+### PotatoMesh — YYC Calgary
+
+- Resource ID: potatomesh-yyc
+- Location or context: Calgary, Alberta, Canada — Local LoRa Node Map
+- Category: Firehose
+- URL: https://potato.meshradionetworks.com/map
+
+PotatoMesh regional instance for the YYC Calgary mesh community. Displays a live local LoRa node map for Calgary and surrounding Alberta area. Federated with the broader PotatoMesh network — no MQTT, just local LoRa data.
+
+Note: Open YYC Node Map — https://potato.meshradionetworks.com/map
+
+### Alberta MeshCore
+
+- Resource ID: alberta-meshcore
+- Location or context: AlbertaMesh.ca — Calgary, Edmonton & Alberta
+- Category: Community
+- URL: https://albertamesh.ca/
+
+Community-supported project helping people across Calgary, Edmonton and Alberta build resilient, long-range text communication networks using affordable LoRa radio hardware. The hub for all Alberta MeshCore regional communities.
+
+Note: Open AlbertaMesh.ca — https://albertamesh.ca/
+
+### Calgary MeshCore
+
+- Resource ID: calgary-meshcore
+- Location or context: Calgary, Alberta — Initial Launch Region
+- Category: Community
+- URL: https://albertamesh.ca/calgary/
+
+Calgary is the initial launch region for Alberta MeshCore (AlbertaMesh.ca). Join the Calgary MeshCore community to connect with local nodes, rooms, and operators across the city.
+
+Note: Open Calgary MeshCore — https://albertamesh.ca/calgary/
+
+### Edmonton MeshCore
+
+- Resource ID: edmonton-meshcore
+- Location or context: Edmonton, Alberta — Second Regional Community
+- Category: Community
+- URL: https://albertamesh.ca/edmonton/
+
+Edmonton is the second regional MeshCore community within the Alberta MeshCore network. Connect with Edmonton-area nodes, rooms, and operators on the AlbertaMesh.ca network.
+
+Note: Open Edmonton MeshCore — https://albertamesh.ca/edmonton/
+
+### YEG Mesh — Edmonton
+
+- Resource ID: yegmesh
+- Location or context: Edmonton Mesh Network Community — yegmesh.ca
+- Category: Community
+- URL: https://yegmesh.ca/p/getting-started
+
+Edmonton Mesh Network Community. Edmonton runs MeshCore — if you're new and undecided, start with MeshCore, that's where the local nodes, rooms, and operators are. Getting started guide for new Edmonton mesh users.
+
+Note: Getting Started Guide — https://yegmesh.ca/p/getting-started
+
+### WAEV — Calgary MeshCore Live Map
+
+- Resource ID: waev-app
+- Location or context: Real-Time Telemetry Platform — MeshCore Radio Networks
+- Category: Map
+- URL: https://waev.app/#/live-map/@51.08967,-114.04690,9.23z
+
+WAEV is a real-time telemetry platform for MeshCore radio networks. Helps operators understand mesh traffic, monitor network health, and optimize coverage — all without compromising operator privacy. Live map centred on Calgary.
+
+Note: Open WAEV Live Map — https://waev.app/#/live-map/@51.08967,-114.04690,9.23z
+
+### MeshRank.net — Calgary Chat
+
+- Resource ID: meshrank-net
+- Location or context: MeshCore Network Rankings — Chat Channel
+- Category: Map
+- URL: https://www.meshrank.net/?channel=chat
+
+MeshRank.net provides network rankings and analytics for MeshCore communities. View Calgary chat channel activity, node rankings, and network statistics. Track operator performance and mesh health across the Alberta network.
+
+Note: Open MeshRank Chat — https://www.meshrank.net/?channel=chat
+
+### CoreComms.net — Calgary Packets
+
+- Resource ID: corecomms-net
+- Location or context: Calgary MeshCore Packet Monitor — corecomms.net
+- Category: Firehose
+- URL: https://corecomms.net/packets
+
+CoreComms.net live packet monitor for the Calgary MeshCore network. View real-time packet activity, message traffic, and node telemetry across the Calgary mesh. A community tool for monitoring MeshCore network health.
+
+Note: Open Packet Monitor — https://corecomms.net/packets
+
+### MeshCore Canada Forums
+
+- Resource ID: meshcore-canada-forums
+- Location or context: MeshCore Canada Community Forums — forum.meshcore.ca
+- Category: Community
+- URL: https://forum.meshcore.ca/
+
+Official MeshCore Canada community forums. Discuss MeshCore nodes, network setup, regional communities, and technical topics with operators across Canada including Alberta, Calgary, Edmonton and beyond.
+
+Note: Open Forums — https://forum.meshcore.ca/
+
+### YYC Mesh — Firehose (Zapp)
+
+- Resource ID: zapp-mobile
+- Location or context: Observer Zapp Mobile — Calgary, Alberta
+- Category: Firehose
+- URL: https://yycmesh.meshmonitoring.com/firehose
+
+Live firehose data stream from the YYC Mesh network via the Zapp Mobile observer node. Monitor real-time packet activity, node telemetry, and message traffic across the Calgary mesh.
+
+Note: Open Firehose Feed — https://yycmesh.meshmonitoring.com/firehose
+
+### YYC Mesh — Firehose (WYK0)
+
+- Resource ID: wyk0-bot
+- Location or context: Observer WYK0 Bot — Calgary, Alberta
+- Category: Firehose
+- URL: https://yyc.meshmonitoring.com/firehose
+
+Real-time firehose feed from the YYC Mesh network via the WYK0 bot observer. Track packet flow, signal quality, and node interactions across the YYC Meshtastic network.
+
+Note: Open Firehose Feed — https://yyc.meshmonitoring.com/firehose
+
+### Malla — YYCMesh
+
+- Resource ID: malla-yyc-firehose
+- Location or context: Observer Zapp Mobile — Calgary, Alberta
+- Category: Firehose
+- URL: https://malla-yyc.meshmonitoring.com/
+
+Live data from the YYC Meshtastic Custom Network via the Zapp Mobile observer node and Malla. Real-time packet flow, signal quality, and node interactions across the YYC mesh.
+
+Note: Open Malla Firehose — https://malla-yyc.meshmonitoring.com/
+
+### Canadaverse Mesh — Firehose
+
+- Resource ID: canadaverse-firehose
+- Location or context: Live Packet Feed — Canadaverse National Network
+- Category: Firehose
+- URL: https://canadaverse.meshmonitoring.com/packets
+
+Live firehose feed from the Canadaverse national mesh network. Monitor real-time packet flow, node interactions, and network activity across the Canadaverse Meshtastic mesh.
+
+Note: Open Canadaverse Firehose — https://canadaverse.meshmonitoring.com/packets
+
+### Malla US — Meshtastic Network Firehose
+
+- Resource ID: mshus-firehose
+- Location or context: Live Packet Feed — United States
+- Category: Firehose
+- URL: https://mshus.meshmonitoring.com/packets
+
+Live firehose feed from the US Meshtastic network on Malla dashboard. Monitor real-time packet flow, node interactions, and network activity across the USA Meshtastic mesh.
+
+Note: Open US Meshtastic Firehose — https://mshus.meshmonitoring.com/packets
+
+### Malla CA — Live Packet Feed
+
+- Resource ID: mshca-firehose
+- Location or context: Live Packet Feed — Canada & World Wide
+- Category: Firehose
+- URL: https://mshca.meshmonitoring.com/packets
+
+Live firehose feed from the Canadian Meshtastic network on Malla dashboard. Monitor real-time packet flow, node interactions, and network activity across Canada and beyond.
+
+Note: Open CA Packet Feed — https://mshca.meshmonitoring.com/packets
+
+### Grafana Dashboard — YYC Mesh Network
+
+- Resource ID: yyc-metrics-firehose
+- Location or context: Zapp Mobile Observer — Calgary, Alberta, Canada
+- Category: Firehose
+- URL: https://yycmme.meshmonitoring.com/login
+
+Grafana dashboard for the YYC Meshtastic Metrics Exporter (Zapp Mobile Observer). Visualise live and historical node metrics, packet rates, signal strength, and network health for the Calgary mesh. Log in with username "guest" and password "guest" to view the dashboard.
+
+Note: Login: guest / guest — https://yycmme.meshmonitoring.com/login
+
+### Canadaverse Meshtastic Metrics Exporter
+
+- Resource ID: camme-firehose
+- Location or context: Grafana Dashboard — Canadaverse Network
+- Category: Firehose
+- URL: https://camme.meshmonitoring.com/login
+
+Grafana dashboard for the Canadaverse Meshtastic Metrics Exporter. Visualise live and historical node metrics, packet rates, signal strength, and network health across the Canadaverse MQTT network. Log in with username "guest" and password "guest" to view the dashboard.
+
+Note: Login: guest / guest — https://camme.meshmonitoring.com/login
+
+### msh/US Meshtastic Metrics Exporter
+
+- Resource ID: usmme-firehose
+- Location or context: Grafana Dashboard — USA Network
+- Category: Firehose
+- URL: https://usmme.meshmonitoring.com/login
+
+Grafana dashboard for the msh/US Meshtastic Metrics Exporter. Visualise live and historical node metrics, packet rates, signal strength, and network health across the US Meshtastic mesh network. Log in with username "guest" and password "guest" to view the dashboard.
+
+Note: Login: guest / guest — https://usmme.meshmonitoring.com/login
+
+### YYC Mesh — Chats
+
+- Resource ID: yyc-mesh-chats
+- Location or context: Live Chat Stream — Calgary, Alberta
+- Category: Chat
+- URL: https://yycmesh.meshmonitoring.com/chat
+
+Live chat stream from the YYC Mesh network. Browse real-time messages sent over the Calgary Meshtastic mesh, including channel traffic, direct messages, and community conversations as they happen.
+
+Note: Open Chat Stream — https://yycmesh.meshmonitoring.com/chat
+
+### YYC Mesh — Chats (WYK0)
+
+- Resource ID: wyk0-chats
+- Location or context: Live Chat Stream — Calgary, Alberta
+- Category: Chat
+- URL: https://yyc.meshmonitoring.com/chat
+
+Live chat stream from the YYC Mesh network via the WYK0 bot observer. Browse real-time messages, channel traffic, and community conversations as they flow through the Calgary Meshtastic mesh.
+
+Note: Open Chat Stream — https://yyc.meshmonitoring.com/chat
+
+### Canada Mesh
+
+- Resource ID: canada-mesh
+- Location or context: Meshtastic Network
+- Category: Firehose
+- URL: https://ca.meshmonitoring.com/firehose
+
+National-scale firehose stream aggregating Meshtastic mesh traffic from across Canada. Observe cross-regional packet propagation, node density, and network health at a country-wide level.
+
+Note: Open Firehose Feed — https://ca.meshmonitoring.com/firehose
+
+### Canada Mesh — Chats
+
+- Resource ID: canada-mesh-chats
+- Location or context: Live Chat Stream — Canada
+- Category: Chat
+- URL: https://ca.meshmonitoring.com/chat
+
+Live chat stream aggregating messages from across the Canadian Meshtastic mesh network. Monitor real-time channel traffic, community conversations, and cross-regional message activity from coast to coast.
+
+Note: Open Chat Stream — https://ca.meshmonitoring.com/chat
+
+### YYC Mesh — Malla Chats
+
+- Resource ID: malla-yyc-chats
+- Location or context: Malla Live Chat Stream — Calgary, Alberta
+- Category: Chat
+- URL: https://malla-yyc.meshmonitoring.com/chat
+
+Live chat stream from the YYC Mesh network on Malla dashboard. Browse real-time messages sent over the Calgary Meshtastic mesh, including channel traffic, direct messages, and community conversations as they happen on Malla.
+
+Note: Open Malla Chat Stream — https://malla-yyc.meshmonitoring.com/chat
+
+### Malla US — Meshtastic Network Chats
+
+- Resource ID: malla-us-chats
+- Location or context: Malla Live Chat Stream — United States
+- Category: Chat
+- URL: https://mshus.meshmonitoring.com/chat
+
+Live chat stream from the US Meshtastic network on Malla dashboard. Browse real-time messages sent across the USA Meshtastic mesh, including channel traffic, direct messages, and community conversations as they happen.
+
+Note: Open Malla US Chat Stream — https://mshus.meshmonitoring.com/chat
+
+### Malla CA — Live Chat Stream
+
+- Resource ID: mshca-chats
+- Location or context: Malla Live Chat Stream — Canada & World Wide
+- Category: Chat
+- URL: https://mshca.meshmonitoring.com/chat
+
+Live chat stream from the Canadian Meshtastic network on Malla dashboard. Browse real-time messages sent across the Canadian and worldwide Meshtastic mesh, including channel traffic, direct messages, and community conversations.
+
+Note: Open Malla CA Chat Stream — https://mshca.meshmonitoring.com/chat
+
+### Canadaverse Mesh — Malla Network Chats
+
+- Resource ID: canadaverse-malla-chats
+- Location or context: Malla Live Chat Stream — Canadaverse National Network
+- Category: Chat
+- URL: https://canadaverse.meshmonitoring.com/chat
+
+Live chat stream from the Canadaverse national mesh network on Malla dashboard. Browse real-time messages from across the Canadaverse Meshtastic mesh, including channel traffic, direct messages, and community conversations.
+
+Note: Open Canadaverse Malla Chat Stream — https://canadaverse.meshmonitoring.com/chat
+
+### Grafana Dashboard — YYC Mesh Network
+
+- Resource ID: yyc-metrics-chat
+- Location or context: Zapp Mobile Observer — Calgary, Alberta, Canada
+- Category: Chat
+- URL: https://yycmme.meshmonitoring.com/login
+
+Grafana dashboard for the YYC Meshtastic Metrics Exporter (Zapp Mobile Observer). Visualise live and historical node metrics, packet rates, signal strength, and network health for the Calgary mesh. Log in with username "guest" and password "guest" to view the dashboard.
+
+Note: Login: guest / guest — https://yycmme.meshmonitoring.com/login
+
+### YYC MeshMapper
+
+- Resource ID: meshmapper
+- Location or context: YYC MeshCore Map
+- Category: Map
+- URL: https://yyc.meshmapper.net/
+
+Interactive geographic map of the YYC MeshCore network. Visualize node locations, signal paths, and network topology across the Calgary region in real time.
+
+### MeshCore Analyzer
+
+- Resource ID: meshcore-analyzer
+- Location or context: Network Analysis Tool
+- Category: Analyzer
+- URL: https://analyzer.letsmesh.net/map
+
+Advanced mesh network analysis and visualization tool. Explore node relationships, routing paths, signal metrics, and network performance data for MeshCore deployments.
+
+### MeshMapper YYC
+
+- Resource ID: meshmapper-yyc-core
+- Location or context: RF Coverage Map — Calgary, AB
+- Category: Map
+- URL: https://yyc.meshmapper.net/
+
+Live MeshMapper instance visualizing real-world MeshCore RF coverage across Calgary. See where the mesh reaches, which repeaters provide the best coverage, and where the dead zones are in the YYC area.
+
+Note: Powered by MeshMapper — wiki.meshmapper.net — https://wiki.meshmapper.net/
+
+### Canada Mesh — MeshView
+
+- Resource ID: canada-meshview
+- Location or context: Meshtastic Network — Canada
+- Category: MeshView
+- URL: https://ca.meshmonitoring.com/meshview
+
+National-scale MeshView instance displaying Meshtastic nodes and mesh activity from across Canada. Explore node positions, signal paths, and network topology at a country-wide level.
+
+Note: Open MeshView — https://ca.meshmonitoring.com/meshview
+
+### YYC Mesh — MeshView
+
+- Resource ID: yyc-meshview
+- Location or context: Meshtastic Network — Calgary, Alberta
+- Category: MeshView
+- URL: https://yycmesh.meshmonitoring.com/meshview
+
+YYC-specific MeshView instance displaying Meshtastic nodes and mesh activity across the Calgary region. Explore node positions, signal paths, and local network topology in real time.
+
+Note: Open MeshView — https://yycmesh.meshmonitoring.com/meshview
+
+### Canada Mesh — MeshInfo
+
+- Resource ID: canada-meshinfo
+- Location or context: Meshtastic Network — Canada
+- Category: MeshInfo
+- URL: https://ca.meshmonitoring.com/meshinfo
+
+National-scale MeshInfo dashboard aggregating node data, telemetry, and mesh statistics from across Canada. Browse node details, hardware types, firmware versions, and network health at a country-wide level.
+
+Note: Open MeshInfo — https://ca.meshmonitoring.com/meshinfo
+
+### YYC Mesh — MeshInfo
+
+- Resource ID: yyc-meshinfo
+- Location or context: Meshtastic Network — Calgary, Alberta
+- Category: MeshInfo
+- URL: https://yycmesh.meshmonitoring.com/meshinfo
+
+YYC-specific MeshInfo dashboard aggregating node data, telemetry, and mesh statistics from the Calgary Meshtastic network. Browse node details, hardware types, firmware versions, and local network health.
+
+Note: Open MeshInfo — https://yycmesh.meshmonitoring.com/meshinfo
+
+### YYC MeshCore Network — CoreScope Firehose
+
+- Resource ID: corescope-yyc-firehose
+- Location or context: CoreScope Packets — Calgary, Alberta
+- Category: Firehose
+- URL: https://corescopeyyc.meshmonitoring.com/#/packets
+
+Live packet firehose from the YYC MeshCore Network via CoreScope. Real-time view of all packet activity, node telemetry, and mesh traffic flowing through the Calgary MeshCore network.
+
+Note: YYC CoreScope — https://corescopeyyc.meshmonitoring.com/#/live
+
+### YYC MeshCore Network — CoreScope Chats
+
+- Resource ID: corescope-yyc-chat
+- Location or context: CoreScope Chat Channels — Calgary, Alberta
+- Category: Chat
+- URL: https://corescopeyyc.meshmonitoring.com/#/channels/%23chat
+
+Live chat channel stream from the YYC MeshCore Network via CoreScope. Browse real-time messages, channel traffic, and community conversations flowing through the Calgary MeshCore mesh.
+
+Note: YYC CoreScope — https://corescopeyyc.meshmonitoring.com/#/live
+
+### CedarMesh.ca — GTA+ Mesh Hub
+
+- Resource ID: cedarmesh-hub
+- Location or context: Greater Toronto Area, CA
+- Category: Community
+- URL: https://cedarmesh.ca
+
+Community hub for the Greater Toronto Area Meshtastic and MeshCore mesh network. Features setup guides, local mesh tools, a battery & solar calculator, RF power estimator, and a welcoming space for GTA+ mesh operators.
+
+Note: GTA+ Mesh Community
+
+## Community Networks and Services (55 listings)
+
+Homepage section: https://meshmonitoring.com/#community
+
+### YYC Custom Mesh
+
+- Resource ID: yyc-custom-mesh
+- Location or context: YYCMesh Community
+- Category: Community
+- URL: https://yycmesh.com/
+
+Local HAMs and hobbyists running a public, off-grid communications mesh in Southern Alberta using Meshtastic. Come test the new YYC Mesh radio settings and participate in a fresh Meshtastic network!
+
+Note: YYC Mesh Radio Settings — https://yycmesh.com/about
+
+### Canadaverse
+
+- Resource ID: canadaverse-dashboard
+- Location or context: Dashboard
+- Category: Dashboard
+- URL: https://dash.mt.gt
+
+Community mesh dashboard for the Canadaverse MQTT network. Explore node activity, message traffic, and network statistics. Guest access available with credentials guest / guest.
+
+Note: Login: guest / guest — Maintainer: @tb0hdan
+
+Additional note: Canadaverse Meshtastic Metrics Exporter — https://dash.mt.gt/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now
+
+### Grafana Dashboard — YYC Mesh Network
+
+- Resource ID: yyc-metrics-dashboard
+- Location or context: Zapp Mobile Observer — Calgary, Alberta, Canada
+- Category: Dashboard
+- URL: https://yycmme.meshmonitoring.com/login
+
+Grafana dashboard for the YYC Meshtastic Metrics Exporter (Zapp Mobile Observer). Visualise live and historical node metrics, packet rates, signal strength, and network health for the Calgary mesh. Guest access available with credentials guest / guest.
+
+Note: Login: guest / guest — https://yycmme.meshmonitoring.com/login
+
+### Canadaverse Meshtastic Metrics Exporter
+
+- Resource ID: camme-dashboard
+- Location or context: Grafana Dashboard — Canadaverse Network
+- Category: Dashboard
+- URL: https://camme.meshmonitoring.com/login
+
+Grafana dashboard for the Canadaverse Meshtastic Metrics Exporter. Visualise live and historical node metrics, packet rates, signal strength, and network health across the Canadaverse MQTT network. Guest access available with credentials guest / guest.
+
+Note: Login: guest / guest — https://camme.meshmonitoring.com/login
+
+### MeshCore Canada
+
+- Resource ID: meshcore-ca-hub
+- Location or context: Community Hub — meshcore.ca
+- Category: Community
+- URL: https://meshcore.ca/
+
+The central community hub for MeshCore operators across Canada. Find news, resources, documentation, and community links for the Canadian MeshCore mesh network. A great starting point for anyone getting into MeshCore in Canada.
+
+Note: Canadian MeshCore community hub — https://meshcore.ca/
+
+### CoreScope — MeshCore Canada
+
+- Resource ID: corescope-home
+- Location or context: Live MeshCore Network Dashboard
+- Category: Dashboard
+- URL: https://live.meshcore.ca/#/home
+
+CoreScope is a live MeshCore network dashboard for Canada. Explore connected nodes, active channels, live packet traffic, and observer coverage across the Canadian MeshCore network in real time.
+
+Note: Powered by live.meshcore.ca — https://live.meshcore.ca/#/home
+
+### CoreScope — Mesh LIVE
+
+- Resource ID: corescope-live
+- Location or context: Real-Time Packet Stream — MeshCore Canada
+- Category: Firehose
+- URL: https://live.meshcore.ca/#/live
+
+Watch live MeshCore packet traffic across Canada in real time. CoreScope LIVE streams incoming packets from observer nodes, giving you an instant view of network activity, message routing, and signal events as they happen.
+
+Note: Powered by live.meshcore.ca — https://live.meshcore.ca/#/live
+
+### CoreScope — Map
+
+- Resource ID: corescope-map
+- Location or context: Node Map — MeshCore Canada
+- Category: Map
+- URL: https://live.meshcore.ca/#/map
+
+Interactive node map for the Canadian MeshCore network. See where active nodes and observers are located across Canada, visualise coverage areas, and explore network topology at a glance.
+
+Note: Powered by live.meshcore.ca — https://live.meshcore.ca/#/map
+
+### CoreScope — Channels
+
+- Resource ID: corescope-channels
+- Location or context: Channel Directory — MeshCore Canada
+- Category: Info
+- URL: https://live.meshcore.ca/#/channels
+
+Browse and explore active MeshCore channels across Canada. CoreScope Channels lists all known channels heard by observer nodes, including channel names, activity levels, and the nodes using them.
+
+Note: Powered by live.meshcore.ca — https://live.meshcore.ca/#/channels
+
+### CoreScope — Observers
+
+- Resource ID: corescope-observers
+- Location or context: Observer Network — MeshCore Canada
+- Category: Monitor
+- URL: https://live.meshcore.ca/#/observers
+
+View all active CoreScope observer nodes contributing data to the Canadian MeshCore network. Each observer is an MQTT-connected MeshCore node reporting packets it hears, enabling network-wide analysis and coverage mapping.
+
+Note: Powered by live.meshcore.ca — https://live.meshcore.ca/#/observers
+
+### Canadaverse MeshInfo
+
+- Resource ID: canadaverse-meshinfo
+- Location or context: Node Information Portal
+- Category: Info
+- URL: https://mi.mt.gt/
+
+Detailed node information portal for the Canadaverse mesh network. Look up node profiles, hardware details, telemetry history, and connectivity data for nodes seen on the Canadaverse MQTT server.
+
+### Greater Ottawa Mesh Enthusiasts
+
+- Resource ID: ottawa-mesh
+- Location or context: Ottawa Mesh Community
+- Category: Community
+- URL: https://ottawamesh.ca/
+
+Hub for the Greater Ottawa area Meshtastic mesh community. Find local node information, community resources, and connect with Ottawa-area mesh operators.
+
+### Meshtastic Node Map
+
+- Resource ID: node-map
+- Location or context: map.mt.gt
+- Category: Map
+- URL: https://map.mt.gt/
+
+A nearly live map of Meshtastic nodes seen by the Canadaverse MQTT server. Discover active nodes across Canada, their positions, and signal reach on an interactive map.
+
+### Canadaverse Mesh Wiki
+
+- Resource ID: canadaverse-wiki
+- Location or context: Community Knowledge Base
+- Category: Wiki
+- URL: https://wiki.mt.gt/
+
+Comprehensive wiki covering Canadaverse mesh setup, configuration guides, node best practices, and community documentation for Canadian Meshtastic operators.
+
+### MeshMonitor
+
+- Resource ID: meshmon-kw
+- Location or context: KW / NEOSG2 Region
+- Category: Monitor
+- URL: https://meshmon.canadaverse.org/#nodes
+
+Regional mesh health monitoring and node status dashboard for the Kitchener-Waterloo and NEOSG2 areas. Track node uptime, signal quality, and network health in real time.
+
+### CedarMesh
+
+- Resource ID: cedarmesh
+- Location or context: GTA+ Community Hub
+- Category: Community
+- URL: https://cedarmesh.ca/
+
+Greater Toronto Area and surrounding region community hub featuring tools, setup guides, local mesh resources, and a welcoming space for GTA+ Meshtastic enthusiasts.
+
+### Canadaverse Links Directory
+
+- Resource ID: canadaverse-links
+- Location or context: Resource Index
+- Category: Directory
+- URL: https://canadaverse.org/
+
+Curated directory of Canadaverse mesh network resources, tools, community links, and external references. The central index for everything in the Canadian mesh ecosystem.
+
+### YYC MeshCore Network
+
+- Resource ID: discord-yyc-meshcore
+- Location or context: Discord Community
+- Category: Discord
+- URL: https://discord.gg/CznDhsRWnJ
+
+Join the YYC MeshCore Network Discord server — connect with local mesh operators, share node updates, get help with setup, and stay up to date with YYC mesh activity.
+
+Note: Join the YYC MeshCore Network — open to all mesh enthusiasts
+
+### Mesh Monitoring
+
+- Resource ID: telegram-meshmonitoring-channel
+- Location or context: Telegram Channel
+- Category: Telegram
+- URL: https://t.me/meshmonitoring
+
+Official Mesh Monitoring Telegram channel — stay up to date with announcements, new listings, and updates for the Canadian & USA mesh network directory.
+
+Note: Announcements & updates channel
+
+### Mesh Monitoring
+
+- Resource ID: telegram-meshmonitoring-group
+- Location or context: Telegram Group
+- Category: Telegram
+- URL: https://t.me/meshmonitoringgroup
+
+Official Mesh Monitoring Telegram group — join the conversation with mesh operators across Canada and the USA. Share tips, ask questions, and connect with the community.
+
+Note: Community discussion group
+
+### Mesh Networks on Telegram
+
+- Resource ID: telegram-mesh-networks
+- Location or context: Telegram Group — Global
+- Category: Telegram
+- URL: https://t.me/+3XvTwby0GW1jYTU5
+
+A Telegram group for mesh networking enthusiasts worldwide. Connect with Meshtastic and MeshCore operators, share network updates, discuss hardware, and stay up to date with the global mesh community.
+
+Note: Global mesh networking community
+
+### Salish Mesh
+
+- Resource ID: salish-mesh
+- Location or context: 🇨🇦 Salish Sea & Surrounding Area — Canada
+- Category: Community
+- URL: https://salishmesh.net/
+
+Community mesh network covering the Salish Sea and surrounding region, connecting Meshtastic operators across coastal British Columbia and the Pacific Northwest border area.
+
+### Vancouver MESH
+
+- Resource ID: vancouver-mesh
+- Location or context: 🇨🇦 Vancouver, BC & South Island — Canada
+- Category: Community
+- URL: https://vancouvermesh.ca/
+
+Community group building a mesh network of solar-powered Meshtastic radios in Vancouver, BC and the South Island area. Focused on resilient, off-grid community communications.
+
+### YEG MESH
+
+- Resource ID: yeg-mesh
+- Location or context: 🇨🇦 Edmonton, Alberta — Canada
+- Category: Community
+- URL: https://yegmesh.ca/
+
+Edmonton's core mesh community, following the Calgary community's lead and adopting the new "Custom LongModTurbo" settings for a fresh, high-performance Meshtastic network.
+
+### MeshMapper YOW
+
+- Resource ID: meshmapper-yow-community
+- Location or context: 🇨🇦 Ottawa, Ontario — Canada
+- Category: Community
+- URL: https://yow.meshmapper.net/
+
+Live MeshMapper instance visualizing real-world MeshCore RF coverage across Ottawa (YOW). Built and maintained by the Greater Ottawa Mesh Radio Enthusiasts.
+
+Note: Community: Greater Ottawa Mesh Radio Enthusiasts — https://ottawamesh.ca/
+
+### Interlink Radio
+
+- Resource ID: interlink-radio-community
+- Location or context: Mesh Chat Groups & Resources
+- Category: Directory
+- URL: https://interlinkradio.weebly.com/
+
+A community hub sharing Telegram mesh chat groups, Discord mesh groups, and resources for Meshtastic and MeshCore enthusiasts worldwide. A great starting point for finding your local mesh community online.
+
+### Discord Channel — GTA+ LoRa Meshes
+
+- Resource ID: cedarmesh-discord
+- Location or context: Greater Toronto Area, CA
+- Category: Community
+- URL: https://discord.com/invite/e8tDZAGPv5
+
+Official Discord server for the GTA+ LoRa Mesh community. Join to connect with local operators, share field notes, and coordinate network improvements.
+
+Note: CedarMesh.ca — https://cedarmesh.ca
+
+### GTA+ MeshCore Map
+
+- Resource ID: gta-meshcore-map
+- Location or context: Greater Toronto Area, CA
+- Category: Map
+- URL: https://analyzer.letsmesh.net/map?lat=43.76723&long=-79.42263&zoom=11
+
+Interactive MeshCore network map for the Greater Toronto Area and surrounding regions, powered by the LetsMesh analyzer.
+
+Note: CedarMesh.ca — https://cedarmesh.ca
+
+### Battery & Solar Runtime Calculator
+
+- Resource ID: cedarmesh-battery-calc
+- Location or context: Greater Toronto Area, CA
+- Category: Tool
+- URL: https://cedarmesh.ca/battery_solar_runtime_calculator.html
+
+Estimate device runtime with battery packs and optional solar assist. A handy tool for planning off-grid Meshtastic deployments.
+
+Note: CedarMesh.ca — https://cedarmesh.ca
+
+### RF Power & EIRP Estimator
+
+- Resource ID: cedarmesh-rf-calc
+- Location or context: Greater Toronto Area, CA
+- Category: Tool
+- URL: https://cedarmesh.ca/rf_power_eirp_estimator.html
+
+Calculate effective radiated power based on TX power, antenna gain, and cable/connector losses. Essential for planning compliant and optimized Meshtastic setups.
+
+Note: CedarMesh.ca — https://cedarmesh.ca
+
+### CedarMesh Blog
+
+- Resource ID: cedarmesh-blog
+- Location or context: Greater Toronto Area, CA
+- Category: Community
+- URL: https://cedarmesh.ca/blog.html
+
+Updates, guides, and field notes from the GTA+ community. A growing resource for Meshtastic and MeshCore operators in the Greater Toronto Area.
+
+Note: CedarMesh.ca — https://cedarmesh.ca
+
+### Waterloo Meshview
+
+- Resource ID: waterloo-meshview
+- Location or context: Waterloo, CA
+- Category: Dashboard
+- URL: https://canadaverse.org/map
+
+Waterloo region dashboard for mesh stats and node health, powered by the Canadaverse network.
+
+Note: Canadaverse — https://canadaverse.org
+
+### Waterloo MeshSense
+
+- Resource ID: waterloo-meshsense
+- Location or context: Waterloo, CA
+- Category: Dashboard
+- URL: https://meshsense.canadaverse.org/
+
+Waterloo sensor data and environmental dashboards, providing real-time mesh health and coverage insights for the Waterloo region.
+
+Note: Canadaverse — https://canadaverse.org
+
+### Canadaverse ADS-B
+
+- Resource ID: canadaverse-adsb
+- Location or context: Canada
+- Category: Dashboard
+- URL: https://adsb.canadaverse.org/
+
+Live aircraft tracking and local ADS-B coverage, hosted by the Canadaverse community. A unique complement to the mesh network monitoring suite.
+
+Note: Canadaverse — https://canadaverse.org
+
+### SF Bay Area — MeshCore Analyzer
+
+- Resource ID: corescope-sfbay
+- Location or context: CoreScope — San Francisco Bay Area
+- Category: MeshView
+- URL: https://analyzer.00id.net/#/live
+
+Live MeshCore CoreScope analyzer for the SF Bay Area mesh network. Monitor real-time node activity, channel traffic, and network topology across the San Francisco Bay Area MeshCore community.
+
+Note: SF Bay Area MeshCore — https://analyzer.00id.net/#/live
+
+### TennMesh — Tennessee CoreScope
+
+- Resource ID: corescope-tennmesh
+- Location or context: CoreScope — Tennessee
+- Category: MeshView
+- URL: https://live.tennmesh.com/#/live
+
+Live MeshCore CoreScope analyzer for the TennMesh network covering Tennessee. Track node positions, channel activity, and mesh connectivity across the TennMesh community.
+
+Note: TennMesh — Tennessee — https://live.tennmesh.com/#/live
+
+### Boston MeshCore — CoreScope
+
+- Resource ID: corescope-boston
+- Location or context: CoreScope — Boston, Massachusetts
+- Category: MeshView
+- URL: https://mcanalyzer.yellowcooln.cloud/
+
+Live MeshCore CoreScope analyzer for the Boston mesh network. Monitor node activity, channel traffic, and network health for the Boston MeshCore community.
+
+Note: Boston MeshCore — https://mcanalyzer.yellowcooln.cloud/
+
+### CascadiaMesh Analyzer
+
+- Resource ID: corescope-cascadia
+- Location or context: CoreScope — Pacific Northwest
+- Category: MeshView
+- URL: https://analyzer.cascadiamesh.org/#/live
+
+Live MeshCore CoreScope analyzer for CascadiaMesh covering the Pacific Northwest. Track node positions, channel activity, and mesh connectivity across the PNW CascadiaMesh community.
+
+Note: CascadiaMesh — PNW — https://analyzer.cascadiamesh.org/#/live
+
+### SWBC / Salish Mesh — CoreScope
+
+- Resource ID: corescope-swbc
+- Location or context: CoreScope — 🇨🇦 British Columbia, Canada
+- Category: MeshView
+- URL: https://analyzer.ve7kod.ca/map#/live
+
+Live MeshCore CoreScope analyzer for the SWBC and Salish Mesh community covering coastal British Columbia. Monitor node activity, channel traffic, and network health across the Salish Sea region.
+
+Note: SWBC / Salish Mesh — BC — https://analyzer.ve7kod.ca/map#/live
+
+### West Coast Mesh — CoreScope
+
+- Resource ID: corescope-wcmesh
+- Location or context: CoreScope — WCMesh, West Coast USA
+- Category: MeshView
+- URL: https://analyzer.wcmesh.com/#/live
+
+Live MeshCore CoreScope analyzer for West Coast Mesh (WCMesh). Monitor real-time node activity, channel traffic, and network topology across the WCMesh community on the US West Coast.
+
+Note: WCMesh — West Coast USA — https://analyzer.wcmesh.com/#/live
+
+### MeshCore Analyzer — LetsMesh.net
+
+- Resource ID: corescope-letsmesh
+- Location or context: CoreScope — LetsMesh Network
+- Category: MeshView
+- URL: https://analyzer.letsmesh.net/nodes/repeaters
+
+Live MeshCore CoreScope analyzer for the LetsMesh.net network. Browse repeater nodes, track channel activity, and monitor network health across the LetsMesh community.
+
+Note: LetsMesh.net — https://analyzer.letsmesh.net/nodes/repeaters
+
+### MeshCore Analyzer — LetsMesh Forum
+
+- Resource ID: corescope-letsmesh-forum
+- Location or context: Forum — LetsMesh Community
+- Category: Community
+- URL: https://forum.letsmesh.net/?utm_source=analyzer&utm_medium=nav
+
+The LetsMesh community forum, linked from the MeshCore Analyzer. Discuss MeshCore topics, share network updates, and connect with the LetsMesh community.
+
+Note: LetsMesh Forum — https://forum.letsmesh.net/
+
+### MeshCore.ca — CoreScope Live
+
+- Resource ID: corescope-meshcore-ca-live
+- Location or context: CoreScope — 🇨🇦 MeshCore Canada
+- Category: MeshView
+- URL: https://live.meshcore.ca/#/live
+
+Live MeshCore CoreScope analyzer for the MeshCore Canada community. Monitor real-time node activity, channel traffic, and mesh connectivity across the Canadian MeshCore network.
+
+Note: MeshCore Canada — https://live.meshcore.ca/#/live
+
+### MeshCore Canada — CartoLive
+
+- Resource ID: corescope-cartolive-canada
+- Location or context: CoreScope Map — 🇨🇦 Canadaverse
+- Category: Map
+- URL: https://carto.canadaverse.org/
+
+CartoLive is a real-time MeshCore node map for the Canadaverse network. Visualise live node positions, signal paths, and mesh topology across the Canadian MeshCore community.
+
+Note: Canadaverse — https://canadaverse.org/
+
+### NebraskaMesh — CoreScope Analyzer
+
+- Resource ID: corescope-nebraskamesh
+- Location or context: CoreScope MeshCore Analyzer — Nebraska
+- Category: Dashboard
+- URL: https://analyzer.nebraskamesh.net/
+
+Nebraska MeshCore Analyzer powered by CoreScope. Real-time analysis of MeshCore LoRa mesh traffic across the Nebraska mesh network. Maintained by @DOS\_.
+
+Note: By @DOS\_ — https://analyzer.nebraskamesh.net/
+
+### YYC MeshCore Network — CoreScope
+
+- Resource ID: corescope-yyc-live
+- Location or context: CoreScope — 🇨🇦 Calgary, Alberta
+- Category: Dashboard
+- URL: https://corescopeyyc.meshmonitoring.com/#/live
+
+Real-time MeshCore LoRa mesh network analyzer for the YYC Calgary network. Live view of node activity, RF links, packet flow, and mesh topology across the Calgary MeshCore community.
+
+Note: YYC Calgary — https://corescopeyyc.meshmonitoring.com/#/live
+
+### YYC MeshCore Network — CoreScope Map
+
+- Resource ID: corescope-yyc-map
+- Location or context: CoreScope Node Map — 🇨🇦 Calgary, Alberta
+- Category: Map
+- URL: https://corescopeyyc.meshmonitoring.com/#/map
+
+Interactive node map for the YYC Calgary MeshCore network. See where active nodes and observers are located across the Calgary metro area, visualise coverage areas, and explore mesh topology at a glance.
+
+Note: YYC Calgary — https://corescopeyyc.meshmonitoring.com/#/map
+
+### YYC MeshCore Network — CoreScope Observers
+
+- Resource ID: corescope-yyc-observers
+- Location or context: CoreScope Observer Network — 🇨🇦 Calgary, Alberta
+- Category: Monitor
+- URL: https://corescopeyyc.meshmonitoring.com/#/observers
+
+View all active CoreScope observer nodes contributing data to the YYC Calgary MeshCore network. Each observer is an MQTT-connected MeshCore node reporting packets it hears, enabling network-wide analysis and coverage mapping across the Calgary mesh.
+
+Note: YYC Calgary — https://corescopeyyc.meshmonitoring.com/#/observers
+
+### YYC MeshCore Network — CoreScope Channels
+
+- Resource ID: corescope-yyc-channels
+- Location or context: CoreScope Channel Directory — 🇨🇦 Calgary, Alberta
+- Category: Info
+- URL: https://corescopeyyc.meshmonitoring.com/#/channels
+
+Browse all active MeshCore channels heard by observer nodes across the YYC Calgary network. Lists channel names, activity levels, and the nodes using them — a live directory of community conversations flowing through the Calgary MeshCore mesh.
+
+Note: YYC Calgary — https://corescopeyyc.meshmonitoring.com/#/channels
+
+### Canadaverse Mesh Monitor
+
+- Resource ID: canadaverse-meshmon
+- Location or context: MeshMonitor — 🇨🇦 Canadaverse
+- Category: MeshMonitor
+- URL: https://meshmon.canadaverse.org/
+
+MeshMonitor instance for the Canadaverse network. Real-time monitoring of MeshCore node health, packet activity, and network coverage across the Canadaverse mesh.
+
+Note: Canadaverse — https://canadaverse.org/
+
+### Release Impact Radar
+
+- Resource ID: canadaverse-release-radar
+- Location or context: MeshCore Release Review — 🇨🇦 Canadaverse
+- Category: Dashboard
+- URL: https://canadaverse.org/meshcore/radar/
+
+MeshCore release and impact review for the Canadaverse network. Tracks firmware releases, evaluates their impact on the Canadian MeshCore mesh, and provides a timeline of changes affecting the community.
+
+Note: Canadaverse — https://canadaverse.org/
+
+### Beacon — Canadaverse
+
+- Resource ID: beacon-canadaverse
+- Location or context: MeshCore Beacon — 🇨🇦 Canadaverse
+- Category: Dashboard
+- URL: https://beacon.canadaverse.org/?tab=Map
+
+Beacon for Canadaverse-linked resources. A MeshCore Network Analyzer providing a live map and hub aggregating links, tools, and services connected to the Canadaverse MeshCore ecosystem.
+
+Note: Canadaverse — https://canadaverse.org/
+
+### Beacon — MeshCore Canada
+
+- Resource ID: beacon-meshcore-ca
+- Location or context: MeshCore Beacon — 🇨🇦 MeshCore Canada
+- Category: Dashboard
+- URL: https://dev.meshcore.ca/?tab=Map
+
+BEACON MeshCore Network Analyzer for MeshCore Canada. Dev environment for MeshCore Canada — a live map and network analyzer providing real-time visibility into the Canadian MeshCore network, supporting new features and integrations.
+
+Note: MeshCore Canada — https://live.meshcore.ca/#/home
+
+### Krabs Lagoon
+
+- Resource ID: krabs-lagoon
+- Location or context: Live MeshCore Canada — 🇨🇦 Canadaverse
+- Category: Map
+- URL: https://canadaverse.org/krab/lagoon/
+
+Live MeshCore Canada view showing active citizens, RF links, and neighbourhoods around the lagoon. A real-time visualisation of the Canadaverse mesh topology centred on the Krabs Lagoon node cluster.
+
+Note: Canadaverse — https://canadaverse.org/
+
+### Krabs Lagoon Room
+
+- Resource ID: krabs-lagoon-room
+- Location or context: Read-Only Room — 🇨🇦 Canadaverse
+- Category: Chat
+- URL: https://term.canadaverse.org/
+
+Read-only room chat, packet activity, heard nodes, and observer health for the Krabs Lagoon area. A terminal-style view of real-time mesh activity from the Canadaverse Krabs Lagoon node cluster.
+
+Note: Canadaverse — https://canadaverse.org/
+
+## Mesh Tools and Resources (22 listings)
+
+Homepage section: https://meshmonitoring.com/#resources
+
+### Meshtastic↔MeshCore Relay
+
+- Resource ID: mt-mc-relay
+- Location or context: Protocol Bridge
+- Category: Tool
+- URL: https://meshnard.com/mesh/mt-mc_relay
+
+A relay bridge enabling seamless message passing between Meshtastic and MeshCore networks, allowing operators on both protocols to communicate across the mesh.
+
+### Canadian Mesh Links
+
+- Resource ID: canadian-mesh-links
+- Location or context: by MeshNard
+- Category: Directory
+- URL: https://meshnard.com/meshlinks
+
+Curated directory of Canadian mesh network resources, tools, communities, and reference links compiled by MeshNard for Meshtastic and MeshCore operators across Canada.
+
+### Mesh Web Relay
+
+- Resource ID: mesh-web-relay
+- Location or context: Northern BC
+- Category: Relay
+- URL: https://relay.meshnard.com/
+
+A secure message relay bridging the internet, local Meshtastic and MeshCore networks in Northern BC, and the Canadaverse MQTT network — enabling cross-network communication.
+
+### MeshNard Mesh Software
+
+- Resource ID: meshnard-software
+- Location or context: Open Source Tools
+- Category: Software
+- URL: https://meshnard.com/mesh/software
+
+A collection of open source mesh networking software tools developed by MeshNard for Meshtastic and MeshCore operators, including utilities, scripts, and integrations.
+
+### Meshing Around
+
+- Resource ID: meshing-around
+- Location or context: Mesh Bot
+- Category: Bot
+- URL: https://github.com/SpudGunMan/meshing-around
+
+An open source bot for Meshtastic network testing and BBS activities. Supports automated network health checks, message relay, and bulletin board system features for mesh operators.
+
+### MeshCore Bot
+
+- Resource ID: meshcore-bot
+- Location or context: Python Automation Bot
+- Category: Bot
+- URL: https://github.com/agessaman/meshcore-bot
+
+A Python bot connecting to MeshCore networks via serial, BLE, or TCP/IP. Responds to keywords, executes plugin-based commands, and provides weather, solar conditions, and satellite pass data. Includes Discord bridge, MQTT packet capture, map uploader, rate limiting, user management, and scheduled messages.
+
+### MeshMonitor
+
+- Resource ID: meshmonitor-org
+- Location or context: Your mesh. Your data.
+- Category: MeshMonitor
+- URL: https://meshmonitor.org/
+
+Self-hosted Meshtastic monitoring with real-time maps, alerts, and full network awareness.
+
+### MeshSense
+
+- Resource ID: meshsense-app
+- Location or context: Desktop Network Monitor
+- Category: Software
+- URL: https://affirmatech.com/meshsense
+
+A simple, open-source application that monitors, maps and graphically displays all the vital stats of your area's Meshtastic network — including connected nodes, signal reports, trace routes and more.
+
+### Meshtastic Metrics Exporter
+
+- Resource ID: meshtastic-metrics-exporter
+- Location or context: MQTT → TimescaleDB + Grafana
+- Category: Tool
+- URL: https://github.com/tcivie/meshtastic-metrics-exporter
+
+Collects and stores comprehensive data from Meshtastic MQTT servers into TimescaleDB, with pre-configured Grafana dashboards for visualization and analysis of node telemetry and network activity.
+
+### TC2-BBS-mesh
+
+- Resource ID: tc2-bbs-mesh
+- Location or context: Meshtastic BBS System
+- Category: Bot
+- URL: https://github.com/TheCommsChannel/TC2-BBS-mesh
+
+The TC²-BBS system integrated with Meshtastic devices. Supports message handling, bulletin boards, mail systems, and a channel directory for mesh network operators.
+
+### MeshCore Analyzer — Add an Observer
+
+- Resource ID: meshcore-observer-onboard
+- Location or context: Network Analysis Tool
+- Category: Tool
+- URL: https://analyzer.letsmesh.net/observer/onboard
+
+Observers are MQTT-connected MeshCore nodes that report the packets they hear to the MeshCore Analyzer service. By collecting data from multiple Observers across different locations, the service analyzes network reliability, packet routing, and coverage from many perspectives. Observers can be MeshCore repeaters, room servers, or companion devices.
+
+### MeshInfo Lite
+
+- Resource ID: meshinfo-lite
+- Location or context: MQTT Visualizer — Python + MariaDB
+- Category: MeshInfo
+- URL: https://github.com/dadecoza/meshinfo-lite
+
+A highly customized Python application that connects to an MQTT server receiving Meshtastic messages for visualizing and inspecting traffic. Uses MariaDB to persist content. Docker Compose support included for easy self-hosted deployment.
+
+### MeshInfo
+
+- Resource ID: meshinfo
+- Location or context: Real-time Mesh Web App
+- Category: MeshInfo
+- URL: https://github.com/MeshAddicts/meshinfo
+
+A real-time web application for visualizing and monitoring Meshtastic mesh networks. Connects to one or more MQTT brokers, decodes protobuf and JSON messages in real time, stores everything in PostgreSQL, and serves it through a FastAPI backend and React frontend.
+
+### MeshMapper for MeshCore Wardriving
+
+- Resource ID: meshmapper-wardriving
+- Location or context: RF Coverage Visualizer — MeshCore
+- Category: Wardriving
+- URL: https://wiki.meshmapper.net/
+
+Visualizes real-world MeshCore coverage using data collected by local mesh operators wardriving their area. Unlike simple node maps, MeshMapper shows actual RF coverage — answering 'Can I reach the mesh from here?', 'Which repeater gives the best coverage?', and 'Where are the dead zones?' Built with contributions from the Greater Ottawa Mesh Radio Enthusiasts.
+
+Note: Community: Greater Ottawa Mesh Radio Enthusiasts — https://ottawamesh.ca/
+
+Additional note: Live Coverage Map — YOW Ottawa — https://yow.meshmapper.net/
+
+### MeshMapper YYC
+
+- Resource ID: meshmapper-yyc
+- Location or context: Calgary, Alberta — Canada
+- Category: Wardriving
+- URL: https://yyc.meshmapper.net/
+
+Live MeshMapper instance visualizing real-world MeshCore RF coverage across Calgary (YYC). See where the mesh reaches, which repeaters provide the best coverage, and where the dead zones are.
+
+Note: Network: YYC MeshCore — https://yycmesh.com/
+
+### MeshMapper YOW
+
+- Resource ID: meshmapper-yow
+- Location or context: Ottawa, Ontario — Canada
+- Category: Wardriving
+- URL: https://yow.meshmapper.net/
+
+Live MeshMapper instance visualizing real-world MeshCore RF coverage across Ottawa (YOW). Built and maintained by the Greater Ottawa Mesh Radio Enthusiasts.
+
+Note: Community: Greater Ottawa Mesh Radio Enthusiasts — https://ottawamesh.ca/
+
+### Mesh Web Relay
+
+- Resource ID: mesh-web-relay-2
+- Location or context: Web-based Meshtastic Relay
+- Category: Relay
+- URL: https://relay.meshnard.com/
+
+A web-based relay for Meshtastic networks by meshnard. Connect to your local mesh from any browser — no app install required. Bridges Meshtastic MQTT traffic to a clean web interface for sending and receiving messages across the mesh.
+
+Note: By meshnard
+
+### Interlink Radio
+
+- Resource ID: interlink-radio
+- Location or context: Mesh Resources & Chat Groups
+- Category: Directory
+- URL: https://interlinkradio.weebly.com/
+
+A community resource hub sharing Telegram mesh chat groups, Discord mesh groups, and much more for Meshtastic and MeshCore enthusiasts. Created to help the community discover and connect with mesh chat groups worldwide.
+
+### EastMeSH
+
+- Resource ID: eastmesh-dashboard
+- Location or context: CoreScope — Eastern US MeshCore Initiative
+- Category: Dashboard
+- URL: https://eastme.sh/
+
+Eastern US MeshCore is an initiative to bring all east coast MeshCore communities together in order to visualize the traffic between states from a single site. Aggregates live mesh traffic across the eastern seaboard into one unified view.
+
+### CoreComms
+
+- Resource ID: corecomms-dashboard
+- Location or context: CoreScope — Global MeshCore Telemetry Platform
+- Category: Dashboard
+- URL: https://corecomms.net/
+
+CoreComms is a comprehensive, real-time mesh network monitoring and telemetry platform designed to visualize, track, and diagnose mesh network traffic on a global scale. Provides live dashboards for MeshCore network health, node activity, and inter-community traffic.
+
+### MeshCore Ninja — Firmwares
+
+- Resource ID: meshcore-ninja-firmwares
+- Location or context: MeshCore Firmware Directory
+- Category: Directory
+- URL: https://meshcore.ninja/firmwares/
+
+A comprehensive directory of MeshCore firmware builds and variants. Find the right firmware for your hardware, compare versions, and stay up to date with the latest MeshCore firmware releases across supported devices.
+
+### MeshCore Ninja — Software
+
+- Resource ID: meshcore-ninja-software
+- Location or context: MeshCore Software Directory
+- Category: Directory
+- URL: https://meshcore.ninja/software/
+
+A curated directory of MeshCore software tools, clients, and utilities. Discover apps, dashboards, and integrations built for the MeshCore ecosystem, all in one place.
+
+## USA Regional Mesh Communities (76 listings)
+
+Homepage section: https://meshmonitoring.com/#usa
+
+### msh/US Meshtastic Metrics Exporter
+
+- Resource ID: usmme-dashboard
+- Location or context: Grafana Dashboard — USA Network
+- Category: Dashboard
+- URL: https://usmme.meshmonitoring.com/login
+
+Grafana dashboard for the msh/US Meshtastic Metrics Exporter. Visualise live and historical node metrics, packet rates, signal strength, and network health across the US Meshtastic mesh network. Guest access available with credentials guest / guest.
+
+Note: Login: guest / guest — https://usmme.meshmonitoring.com/login
+
+### SF Bay Area Mesh
+
+- Resource ID: sf-bay-area
+- Location or context: San Francisco Bay Area — USA
+- Category: MeshView
+- URL: https://meshview.bayme.sh
+
+Meshtastic mesh network viewer for the San Francisco Bay Area. Explore active nodes, signal reports, and network activity across the Bay Area mesh community.
+
+### Sacramento Valley Mesh
+
+- Resource ID: sacramento-valley
+- Location or context: Sacramento Valley — USA
+- Category: MeshView
+- URL: https://www.svme.sh
+
+Meshtastic mesh network viewer for the Sacramento Valley region. Monitor local nodes, trace routes, and track network coverage across the Sacramento Valley mesh.
+
+### New York Mesh
+
+- Resource ID: new-york-mesh
+- Location or context: New York — USA
+- Category: MeshView
+- URL: https://meshview.nyme.sh
+
+Meshtastic mesh network viewer for the New York area. Explore active nodes, message traffic, and signal coverage across the New York Meshtastic community.
+
+### NYmesh
+
+- Resource ID: nyme-sh
+- Location or context: New York City Metro — USA
+- Category: Community
+- URL: https://nyme.sh/
+
+A group of Meshtastic enthusiasts based in the New York City metro area. Open to anyone curious about Meshtastic or mesh radio technologies. Join their Discord community to connect with the crew and explore the NYC mesh.
+
+### CNYmesh
+
+- Resource ID: cnymesh
+- Location or context: Central New York — USA
+- Category: Community
+- URL: https://cnymesh.org/
+
+Building a community-powered Meshtastic mesh network across the Syracuse region — covering Onondaga, Oswego, Madison, Oneida, Cayuga, and Cortland counties — with connections to Rochester, Buffalo, Ithaca, and Albany.
+
+### NYC Mesh WiFi Network
+
+- Resource ID: nyc-mesh-wifi
+- Location or context: New York City — USA
+- Category: Community
+- URL: https://www.nycmesh.net/
+
+A diverse group of volunteers dedicated to ending the digital divide and extending high-speed, reliable internet to all New Yorkers. A neutral community network that does not monitor, collect, store or block any user data or content.
+
+### Mesh NY — Chat
+
+- Resource ID: mesh-ny-chat
+- Location or context: New York — USA
+- Category: Chat
+- URL: https://malla.nyme.sh/chat
+
+Real-time data from the big apple. Malla view of nyme.sh — live chat stream from the New York Meshtastic network.
+
+### BuffaLoRa & SnyderMesh
+
+- Resource ID: buffalora-snydermesh
+- Location or context: Buffalo, NY — USA
+- Category: Community
+- URL: https://buffalora.org/
+
+Community mesh network serving the Buffalo, NY area. BuffaLoRa and SnyderMesh are local Meshtastic groups building coverage across Western New York.
+
+### Meshtastic Discord — Buffalo
+
+- Resource ID: discord-buffalo-ny
+- Location or context: Buffalo, NY — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1214181209597280357
+
+Official Meshtastic Discord channel for Western NY / Buffalo. Join the community under Social → Connect → US - NY - Western.
+
+### Upstate Mesh
+
+- Resource ID: upstatemesh
+- Location or context: Capital Region & Hudson Valley, NY — USA
+- Category: Community
+- URL: https://upstatemesh.org/
+
+Community Meshtastic mesh network covering the Capital Region and Hudson Valley area of upstate New York.
+
+### Meshtastic Discord — Capital Region & Hudson Valley
+
+- Resource ID: discord-capital-region-ny
+- Location or context: Capital Region, NY — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1282698033657811105
+
+Official Meshtastic Discord channel for the NY Capital Region and Hudson Valley. Join under Social → Connect → US - NY Capital Region and Hudson Valley.
+
+### Meshtastic Discord — Long Island
+
+- Resource ID: discord-long-island-ny
+- Location or context: Suffolk / Nassau / Queens, NY — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1292647069256913031
+
+Official Meshtastic Discord channel for Long Island (Suffolk, Nassau, Queens). Join under Social → Connect → US NY - Long Island Suffolk/Nassau/Queens.
+
+### Meshtastic Discord — Rochester
+
+- Resource ID: discord-rochester-ny
+- Location or context: Rochester, NY — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1292647069256913031
+
+Official Meshtastic Discord channel for Rochester, NY. Join under Social → Connect → US-Rochester, NY.
+
+### Kaatskills Mesh
+
+- Resource ID: kaatskills-mesh
+- Location or context: Sullivan County & Southern Catskills, NY — USA
+- Category: Community
+- URL: https://kmesh.us/
+
+Community Meshtastic mesh network covering Sullivan County and the Southern Catskills region of New York.
+
+### Hudson Hams Discord
+
+- Resource ID: hudson-hams-discord
+- Location or context: Sullivan County & Southern Catskills, NY — USA
+- Category: Social
+- URL: https://discord.gg/2J6BuhR
+
+Discord community for Hudson Hams — amateur radio and Meshtastic operators in the Sullivan County and Southern Catskills area.
+
+### Meshtastic Discord — Westchester County
+
+- Resource ID: discord-westchester-ny
+- Location or context: Westchester County, NY — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1383046714763509910
+
+Official Meshtastic Discord channel for Westchester County, NY. Join under Social → Connect → US - NY - Westchester County.
+
+### Central NJ Mesh
+
+- Resource ID: cnjmesh
+- Location or context: New Jersey — USA
+- Category: Community
+- URL: https://cnjmesh.me/
+
+Community Meshtastic mesh network serving Central New Jersey.
+
+### Forest Edge Mesh
+
+- Resource ID: forest-edge-nj
+- Location or context: New Jersey — USA
+- Category: Community
+- URL: https://forest-edge.info/
+
+Community Meshtastic mesh network in New Jersey — Forest Edge node cluster.
+
+### CT Mesh (Statewide)
+
+- Resource ID: ctmesh
+- Location or context: Connecticut — USA
+- Category: Community
+- URL: https://ctmesh.org/
+
+Statewide Meshtastic mesh network covering Connecticut. Building community-powered mesh coverage across the state.
+
+### CT Mesh Discord
+
+- Resource ID: ctmesh-discord
+- Location or context: Connecticut — USA
+- Category: Social
+- URL: https://discord.gg/m4F328as3K
+
+Official Discord community for CT Mesh — the statewide Connecticut Meshtastic network.
+
+### Philly Mesh
+
+- Resource ID: phillymesh
+- Location or context: Philadelphia / Delaware Valley — USA
+- Category: Community
+- URL: https://phillymesh.net/
+
+Community hub for Meshtastic and mesh networking enthusiasts in the Philadelphia area. Revived as the go-to resource for local Meshtastic users across the Philly metro and Delaware Valley.
+
+### Philly Radio & Meshtastic Discord
+
+- Resource ID: philly-radio-discord
+- Location or context: Philadelphia / Delaware Valley — USA
+- Category: Social
+- URL: https://discord.gg/MWWbAkRR9v
+
+The primary Discord server for Meshtastic and radio enthusiasts in the Philadelphia area (PRM). Join to connect with local operators and get help getting started.
+
+### Meshtastic Discord — Philadelphia PA/Delaware Valley
+
+- Resource ID: discord-philly-pa
+- Location or context: Philadelphia / Delaware Valley — USA
+- Category: Social
+- URL: https://discord.com/channels/867578229534359593/1280671409995255809
+
+Official Meshtastic Discord channel for the PA/Delaware Valley region. Join under Social → Connect → US - Philadelphia PA/Delaware Valley.
+
+### Delaware Meshtastic (deme.sh)
+
+- Resource ID: delaware-mesh
+- Location or context: Delaware — USA
+- Category: Community
+- URL: https://deme.sh/
+
+Delaware Meshtastic community group on Facebook, also accessible at deme.sh. The Philly mesh connects to Delaware nodes about once a month through propagation or node flyovers.
+
+### WPAMesh
+
+- Resource ID: wpamesh
+- Location or context: Western Pennsylvania — USA
+- Category: Community
+- URL: https://wpamesh.net/
+
+Community Meshtastic mesh network for Western Pennsylvania (Pittsburgh / Yinzer area). Includes a Discord server as their main communication platform.
+
+### Boston Mesh
+
+- Resource ID: bostonmesh
+- Location or context: Massachusetts — USA
+- Category: Community
+- URL: https://bostonmesh.org/
+
+Community Meshtastic mesh network for the Boston and Greater Massachusetts area. Connecting operators across the Bay State.
+
+### Meshtastic Discord — Massachusetts
+
+- Resource ID: discord-ma-meshtastic
+- Location or context: Massachusetts — USA
+- Category: Social
+- URL: https://discord.com/invite/ktMAKGBnBs
+
+Official Meshtastic Discord channel for Massachusetts. Join under Social → Connect → US - Massachusetts.
+
+### Rhode Island Mesh
+
+- Resource ID: rimesh
+- Location or context: Rhode Island — USA
+- Category: Social
+- URL: https://discord.com/invite/ktMAKGBnBs
+
+Community Meshtastic mesh network for Rhode Island. Building local coverage across the Ocean State.
+
+### Vermont Mesh
+
+- Resource ID: vtmesh
+- Location or context: Vermont — USA
+- Category: Social
+- URL: https://discord.com/invite/ktMAKGBnBs
+
+Community Meshtastic mesh network for Vermont. Connecting operators across the Green Mountain State.
+
+### SoCal Mesh
+
+- Resource ID: los-angeles-mesh
+- Location or context: Los Angeles — USA
+- Category: MeshView
+- URL: https://meshview.socalmesh.org
+
+Meshtastic mesh network viewer for the Southern California / Los Angeles area. Track nodes, signal reports, and mesh activity across the SoCal Meshtastic network.
+
+### Western PA Mesh
+
+- Resource ID: western-pa-mesh
+- Location or context: Western Pennsylvania — USA
+- Category: Map
+- URL: https://map.wpamesh.net
+
+Interactive map and node viewer for the Western Pennsylvania Meshtastic mesh network. Monitor local nodes and network coverage across the WPA mesh community.
+
+### Chicagoland Mesh
+
+- Resource ID: chicago-mesh
+- Location or context: Chicago — USA
+- Category: MeshView
+- URL: https://meshview.chicagolandmesh.org
+
+Meshtastic mesh network viewer for the Chicagoland area. Explore active nodes, signal reports, and network activity across the Chicago and surrounding area mesh community.
+
+### Freq51 Mesh
+
+- Resource ID: salt-lake-city-mesh
+- Location or context: Salt Lake City — USA
+- Category: MeshView
+- URL: https://meshview.freq51.net/
+
+Meshtastic mesh network viewer for the Salt Lake City area. Monitor nodes, signal coverage, and mesh activity across the Freq51 Meshtastic community in Utah.
+
+### Mountain Mesh
+
+- Resource ID: north-georgia-mesh
+- Location or context: North Georgia / East Tennessee — USA
+- Category: MeshView
+- URL: https://view.mtnme.sh
+
+Meshtastic mesh network viewer for the North Georgia and East Tennessee mountain region. Explore nodes and signal coverage across the mtnme.sh mesh community.
+
+### Mountain Mesh — Chat
+
+- Resource ID: north-georgia-mesh-chat
+- Location or context: North Georgia / East Tennessee — USA
+- Category: Chat
+- URL: https://view.mtnme.sh/chat
+
+Real-time Meshtastic chat stream for the Mountain Mesh community covering North Georgia and East Tennessee. Watch live messages from mesh operators across the mtnme.sh network.
+
+Note: Network: Mountain Mesh — MtnMe.sh — https://mtnme.sh
+
+### Pioneer Valley Mesh
+
+- Resource ID: pioneer-valley-mesh
+- Location or context: Massachusetts — USA
+- Category: MeshView
+- URL: https://meshview.pvmesh.org
+
+Meshtastic mesh network viewer for the Pioneer Valley region of Massachusetts. Track active nodes and network coverage across the PV Mesh community.
+
+### Louisiana Mesh
+
+- Resource ID: louisiana-mesh
+- Location or context: Louisiana — USA
+- Category: MeshView
+- URL: https://meshview.louisianamesh.org
+
+Meshtastic mesh network viewer for Louisiana. Monitor active nodes, signal reports, and mesh activity across the Louisiana Meshtastic community.
+
+### SW Louisiana Mesh
+
+- Resource ID: sw-louisiana-mesh
+- Location or context: Southwest Louisiana — USA
+- Category: Community
+- URL: https://www.swlamesh.com
+
+Meshtastic mesh network hub for Southwest Louisiana. Connect with local mesh operators and explore the SWLA mesh network coverage and community resources.
+
+### Oregon Mesh
+
+- Resource ID: oregon-mesh
+- Location or context: Oregon — USA
+- Category: MeshView
+- URL: https://meshview.meshoregon.com
+
+Meshtastic mesh network viewer for Oregon. Explore active nodes, signal reports, and network coverage across the Oregon Meshtastic community.
+
+### Georgia Mesh
+
+- Resource ID: georgia-mesh
+- Location or context: Georgia — USA
+- Category: MeshView
+- URL: https://meshview.gamesh.net
+
+Meshtastic mesh network viewer for Georgia. Monitor active nodes, signal coverage, and mesh activity across the GA Mesh Meshtastic community.
+
+### MeshSense
+
+- Resource ID: meshsense
+- Location or context: Network Monitor & Visualizer
+- Category: Software
+- URL: https://meshsense.affirmatech.com/
+
+A simple, open-source application that monitors, maps, and graphically displays all the vital stats of your area's Meshtastic network — including connected nodes, signal reports, trace routes, and more.
+
+### South Florida Mesh
+
+- Resource ID: south-florida-mesh
+- Location or context: South Florida — USA
+- Category: MeshMonitor
+- URL: https://meshmonitor.yeraze.com/
+
+Monitoring the South Florida Meshtastic network with real-time updates and comprehensive coverage.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### Tampa Bay Area Mesh
+
+- Resource ID: tampa-bay-mesh
+- Location or context: Tampa Bay, Florida — USA
+- Category: MeshMonitor
+- URL: https://mesh.axiom-labs.dev/
+
+Monitoring the Tampa Bay Area and surrounding Meshtastic Network with real-time updates and comprehensive coverage.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### Central Oregon Mesh
+
+- Resource ID: central-oregon-mesh
+- Location or context: Central Oregon — USA
+- Category: MeshMonitor
+- URL: http://192.81.132.42:8080/
+
+Community-maintained MeshMonitor instance monitoring the Central Oregon Meshtastic network.
+
+### Kansas City Mesh
+
+- Resource ID: kansas-city-mesh
+- Location or context: Kansas City — USA
+- Category: MeshMonitor
+- URL: https://map.kansascitymesh.live/
+
+Monitoring the Kansas City Meshtastic network with real-time updates and comprehensive coverage.
+
+Note: Network: Kansas City Mesh
+
+### Milwaukee City Mesh
+
+- Resource ID: milwaukee-mesh
+- Location or context: Milwaukee, Wisconsin — USA
+- Category: MeshMonitor
+- URL: https://mkemesh.my.id/
+
+Monitoring Milwaukee City mesh network.
+
+Note: Network: Meshconsin — meshconsin.org
+
+### NWI Mesh Net
+
+- Resource ID: nwi-mesh
+- Location or context: Northwest Indiana — USA
+- Category: MeshMonitor
+- URL: https://meshview.nwimesh.net/
+
+A regional mesh network serving Northwest Indiana (Lake, Porter, Newton, Jasper, and LaPorte counties) with a cross-lake link extending connectivity to Chicago.
+
+Note: Network: NWIMesh.net — nwimesh.net
+
+### Indiana Mesh
+
+- Resource ID: indiana-mesh
+- Location or context: Indiana — USA
+- Category: MeshMonitor
+- URL: https://meshmap.tranziq.net/
+
+Monitoring the State of Indiana Meshtastic Network with real-time updates and comprehensive coverage.
+
+Note: Network: CIMesh — cimesh.net
+
+### Tulsa/Broken Arrow Mesh
+
+- Resource ID: tulsa-mesh
+- Location or context: Tulsa/Broken Arrow, Oklahoma — USA
+- Category: MeshMonitor
+- URL: https://mesh.b33rman.com/
+
+Monitoring the Tulsa and Broken Arrow area Meshtastic network.
+
+Note: Networks: Tulsa Meshtastic — tulsa-meshtastic.com | OKMesh — okmesh.org
+
+### Central Valley Mesh
+
+- Resource ID: central-valley-mesh
+- Location or context: Central Valley, California — USA
+- Category: MeshInfo
+- URL: https://meshinfo.cvme.sh/map
+
+MeshInfo-powered map and monitoring dashboard for the Central Valley Meshtastic mesh network in California.
+
+### Tahoe Mesh
+
+- Resource ID: tahoe-mesh
+- Location or context: Lake Tahoe Basin, California/Nevada — USA
+- Category: Community
+- URL: https://tahoemesh.org/
+
+Community site documenting, promoting, and providing information about the deployment of Meshtastic in the Lake Tahoe Basin. A hub for local mesh operators and outdoor enthusiasts exploring off-grid mesh communications in the Sierra Nevada.
+
+### Are You Meshing With Us?
+
+- Resource ID: are-you-meshing-with-us
+- Location or context: Florida — USA
+- Category: Community
+- URL: https://areyoumeshingwith.us/
+
+Community hub for the Florida Meshtastic mesh network, covering South Florida and the Tampa Bay Area. Provides resources, node maps, and information for mesh operators across the Sunshine State.
+
+### Florida Mesh
+
+- Resource ID: florida-mesh-discord
+- Location or context: Discord Community
+- Category: Discord
+- URL: https://discord.com/invite/floridamesh
+
+Official Discord server for the Florida Mesh community — connect with mesh operators across the Sunshine State, share node updates, get setup help, and stay current with Florida mesh activity.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### Florida Mesh — Live Chat Stream
+
+- Resource ID: florida-mesh-chat
+- Location or context: Florida — USA
+- Category: Chat
+- URL: https://malla.areyoumeshingwith.us/chat
+
+Live Meshtastic chat stream for the Florida mesh network, powered by Malla. Monitor real-time messages from mesh operators across the Sunshine State.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### Florida Mesh — Live Packet Feed
+
+- Resource ID: florida-mesh-firehose
+- Location or context: Florida — USA
+- Category: Firehose
+- URL: https://malla.areyoumeshingwith.us/packets
+
+Live Meshtastic packet firehose for the Florida mesh network, powered by Malla. Watch real-time packet traffic from nodes across the Sunshine State.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### Florida Mesh — Node Map
+
+- Resource ID: florida-mesh-map
+- Location or context: Florida — USA
+- Category: Map
+- URL: https://map.areyoumeshingwith.us/
+
+Interactive live node map for the Florida Meshtastic mesh network. Explore active nodes, signal coverage, and network topology across the Sunshine State.
+
+Note: Network: Are You Meshing With Us? — areyoumeshingwith.us
+
+### OKMesh
+
+- Resource ID: okmesh
+- Location or context: Oklahoma — USA
+- Category: Community
+- URL: https://okmesh.org/
+
+Community hub for the Oklahoma Meshtastic mesh network. Connects mesh operators across the state and provides resources for building and expanding the Oklahoma mesh.
+
+### Tulsa Meshtastic
+
+- Resource ID: tulsa-meshtastic
+- Location or context: Tulsa, Oklahoma — USA
+- Category: Community
+- URL: https://www.tulsa-meshtastic.com/
+
+Community hub for the Tulsa and Broken Arrow Meshtastic mesh network in Oklahoma. Supports local mesh operators and provides information on the Tulsa/OKMesh deployment.
+
+### Meshconsin
+
+- Resource ID: meshconsin
+- Location or context: Wisconsin — USA
+- Category: Community
+- URL: https://meshconsin.org/
+
+Community hub for the Wisconsin Meshtastic mesh network. Connects mesh operators across the state, with a focus on the Milwaukee area and broader Wisconsin mesh community.
+
+### NWIMesh
+
+- Resource ID: nwimesh
+- Location or context: Northwest Indiana — USA
+- Category: Community
+- URL: https://nwimesh.net/
+
+Community hub for the Northwest Indiana Meshtastic mesh network. Connects mesh operators across the NWI region and provides resources for building and expanding the local mesh.
+
+### CIMesh
+
+- Resource ID: cimesh
+- Location or context: Indiana — USA
+- Category: Community
+- URL: https://cimesh.net/
+
+Community hub for the Central Indiana Meshtastic mesh network. Supports local mesh operators across Indiana and provides information on the CIMesh deployment and coverage.
+
+### Kansas City Mesh
+
+- Resource ID: kansas-city-mesh-community
+- Location or context: Kansas City, Missouri/Kansas — USA
+- Category: Community
+- URL: https://kansascitymesh.live/
+
+Community hub for the Kansas City Meshtastic mesh network spanning the Missouri/Kansas border. Provides resources, node maps, and information for mesh operators across the KC metro area.
+
+### TennMesh
+
+- Resource ID: tennmesh
+- Location or context: Tennessee Meshtastic Community — USA
+- Category: Community
+- URL: https://tennmesh.com/
+
+Community hub for the Tennessee Meshtastic mesh network. Covers node maps, channel info, and resources for mesh operators across Tennessee, including Nashville, Memphis, Knoxville, and Chattanooga.
+
+### TennMesh — CoreScope Live
+
+- Resource ID: tennmesh-corescope
+- Location or context: Tennessee MeshCore Analyzer — CoreScope
+- Category: Dashboard
+- URL: https://live.tennmesh.com/#/live
+
+Live CoreScope MeshCore analyzer for the Tennessee mesh network. Stream real-time packet traffic, explore active channels, and monitor observer coverage across TennMesh.
+
+### NC Mesh
+
+- Resource ID: ncmesh
+- Location or context: North Carolina Meshtastic Community — USA
+- Category: Community
+- URL: https://ncmesh.net/
+
+Community hub for the North Carolina Meshtastic mesh network. Provides node maps, channel resources, and community links for mesh operators across NC including Charlotte, Raleigh, Asheville, and the Research Triangle.
+
+### Georgia Mesh
+
+- Resource ID: georgia-mesh-community
+- Location or context: Georgia Meshtastic Community — USA
+- Category: Community
+- URL: https://georgiamesh.org/
+
+Community hub for the Georgia Meshtastic mesh network. Covers Atlanta, Savannah, Augusta, and surrounding areas with node maps, channel information, and resources for mesh operators across the Peach State.
+
+### NTX Mesh — DFW / North Texas
+
+- Resource ID: ntxmesh
+- Location or context: Dallas-Fort Worth / North Texas — USA
+- Category: Community
+- URL: https://ntxmesh.com
+
+Community group building a mesh network of solar-powered Meshtastic and MeshCore radios across DFW and greater North Texas. Includes county-level modem preset maps, educational resources, and an active Discord community.
+
+### Austin Mesh
+
+- Resource ID: austin-mesh
+- Location or context: Austin, Texas — USA
+- Category: Community
+- URL: https://austinmesh.org
+
+Community-driven free text messaging mesh network built on Meshtastic in Austin, TX. Active community with regular meetups, educational resources, and a growing network of nodes across the Austin metro area.
+
+### Central Texas Mesh — Discord
+
+- Resource ID: central-texas-mesh-discord
+- Location or context: Central Texas — USA
+- Category: Social
+- URL: https://discord.gg/StsH5BncsW
+
+Discord community for Central Texas Meshtastic mesh network operators. Connect with local mesh enthusiasts across the central Texas region.
+
+### Cypress, Texas Meshtastic Club
+
+- Resource ID: cypress-texas-mesh
+- Location or context: Cypress, Texas — USA
+- Category: Social
+- URL: https://discord.gg/KzuwNRwE6q
+
+Local Meshtastic club for the Cypress, Texas area. Building community mesh coverage in the northwest Houston suburbs.
+
+### Las Vegas Meshtastic Network
+
+- Resource ID: lasmesh-community
+- Location or context: Las Vegas, Nevada — USA
+- Category: Community
+- URL: https://lasmesh.com/
+
+Join a decentralized, off-grid communication network powered by Meshtastic in Las Vegas. Whether you’re hiking, off-roading, preparing for emergencies, or coordinating at a crowded event, LASmesh provides a resilient alternative when traditional networks become unreliable. Las Vegas’ unique terrain and urban density make it a prime location for mesh experimentation.
+
+### LASmesh — Discord
+
+- Resource ID: lasmesh-discord
+- Location or context: Las Vegas Meshtastic Network — USA
+- Category: Social
+- URL: https://lasmesh.com/#discord
+
+Official Discord community for the Las Vegas Meshtastic Network. Connect with local mesh operators, share node locations, discuss coverage, and coordinate the growing off-grid communication network across the Las Vegas metro area.
+
+### LASmesh MeshBot Dashboard
+
+- Resource ID: lasmesh-meshbot-dashboard
+- Location or context: Las Vegas Meshtastic Network — USA
+- Category: Dashboard
+- URL: https://lasmesh.com/#meshbot
+
+A live, interactive dashboard pulling real data directly from LASmesh Bot Nodes over the mesh. No MQTT. No cloud relays. Pure off-grid telemetry from the network itself. The LASmesh MeshBot is undergoing a major upgrade to deliver real-time bot node data across the Las Vegas mesh.
+
+### NebraskaMesh
+
+- Resource ID: nebraskamesh-community
+- Location or context: Nebraska Meshtastic & MeshCore Community
+- Category: Community
+- URL: https://nebraskamesh.net/
+
+NebraskaMesh is the community hub for Meshtastic and MeshCore mesh networking across Nebraska. Explore the local mesh network, connect with operators, and track the growing off-grid communication infrastructure across the state. Home of the NebraskaMesh CoreScope Analyzer maintained by @DOS\_.
+
+Note: By @DOS\_ — https://nebraskamesh.net/
+
+### LASmesh Nodes
+
+- Resource ID: lasmesh-nodes
+- Location or context: Las Vegas Meshtastic Network — USA
+- Category: MeshInfo
+- URL: https://lasmesh.com/#nodes
+
+Active and planned infrastructure nodes across the Las Vegas metro area. Track the expanding LASmesh backbone, including solar-powered relay nodes positioned across the unique terrain and urban landscape of greater Las Vegas.
+
+## Community Articles (2 listings)
+
+Homepage section: https://meshmonitoring.com/#articles
+
+### Meshtastic: Getting Internet Info On The Trail
+
+- Resource ID: meshtastic-chatbots
+- Location or context: Community Article · Rob Cathy
+- Category: Article
+- URL: https://yesretired.com/mesthtastic-chatbots
+
+This article shows some interesting use cases for an AI-powered chat bot that can provide basic simple text information as long as there is a MQTT link configured correctly in the Meshtastic chain of radios. To try it yourself, you need to be able to see the node with your radio (e.g. WYK0 bot, WYK2 bot, WYK7 BBS, WYK8 AI bot and WYK10 BBS) or use MQTT to see the node in CanadaVerse network msh/CA on server mqtt.mt.gt, then send a direct message to that node with "cmd" as the only 3 letters.
+
+Note: By Rob Cathy — https://yesretired.com/author/rob
+
+### Mesh Radio – Emergency Preparedness
+
+- Resource ID: mesh-radio-emergency
+- Location or context: Community Article · Rob Cathy
+- Category: Article
+- URL: https://yesretired.com/meshtastic
+
+For when no mobile phone service is available. An introduction to Meshtastic mesh radio as a resilient off-grid communication tool for emergency preparedness, hiking, and remote areas where cellular coverage fails.
+
+Note: By Rob Cathy — https://yesretired.com/author/rob

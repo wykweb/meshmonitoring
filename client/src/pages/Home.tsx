@@ -7,6 +7,7 @@
  */
 
 import { useEffect, useRef, useState } from "react";
+import AlbertaMeshBanner from "@/components/AlbertaMeshBanner";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -4233,6 +4234,11 @@ export default function Home() {
              <span className="text-white/80">Canada</span>, and{" "}
              <span className="text-white/80">USA</span> Meshtastic &amp; Meshcore mesh communities.
           </p>
+
+          {/* Live AlbertaMesh banner */}
+          <div className="w-full mb-10">
+            <AlbertaMeshBanner />
+          </div>
 
           {/* CTAs — now three buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 opacity-0 animate-fade-up animation-delay-400">

@@ -4227,6 +4227,16 @@ export default function Home() {
               className="w-36 h-36 sm:w-44 sm:h-44 rounded-full object-cover ring-2 ring-green-500/30 shadow-[0_0_48px_rgba(34,197,94,0.15)]"
             />
           </div>
+
+          {/* USA Mesh Lagoon below the logo, above the description */}
+          <div className="w-full mb-10">
+            <AlbertaMeshBanner
+              id="usa-mesh"
+              title="USA Mesh Lagoon - AlbertaMesh.ca"
+              initialHeight={261}
+            />
+          </div>
+
           {/* Sub */}
           <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed mb-10 opacity-0 animate-fade-up animation-delay-300">
             Real-time firehose feeds, interactive maps, and network analyzers for the{" "}

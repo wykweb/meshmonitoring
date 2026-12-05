@@ -4733,6 +4733,13 @@ export default function Home() {
       {(!isFiltering || filteredCore.length > 0) && (
       <section id="services" className="py-20 relative">
         <div className="container">
+          <div className="w-full mb-10">
+            <AlbertaMeshBanner
+              id="canada-mesh"
+              title="Canada Mesh Lagoon - AlbertaMesh.ca"
+              initialHeight={263}
+            />
+          </div>
           <div className="mb-10 text-center">
             <p className="mono-label text-blue-400 uppercase tracking-widest text-xs mb-3">
               Core Services

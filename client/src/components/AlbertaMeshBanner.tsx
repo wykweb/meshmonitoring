@@ -3,7 +3,7 @@ import { useEffect } from "react";
 const RESIZE_SCRIPT_ID = "albertamesh-banner-resize";
 
 interface AlbertaMeshBannerProps {
-  id?: "hub" | "lagoon-chat" | "potato";
+  id?: "hub" | "lagoon-chat" | "potato" | "canada-mesh";
   title?: string;
   initialHeight?: number;
 }

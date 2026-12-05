@@ -4235,9 +4235,14 @@ export default function Home() {
              <span className="text-white/80">USA</span> Meshtastic &amp; Meshcore mesh communities.
           </p>
 
-          {/* Live AlbertaMesh banner */}
-          <div className="w-full mb-10">
+          {/* Live AlbertaMesh banners */}
+          <div className="w-full mb-10 flex flex-col gap-6">
             <AlbertaMeshBanner />
+            <AlbertaMeshBanner
+              id="lagoon-chat"
+              title="MeshMonitoring.com Lagoon Chat Rooms - AlbertaMesh.ca"
+              initialHeight={351}
+            />
           </div>
 
           {/* CTAs — now three buttons */}

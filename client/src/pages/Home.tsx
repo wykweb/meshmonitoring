@@ -4243,6 +4243,11 @@ export default function Home() {
               title="MeshMonitoring.com Lagoon Chat Rooms - AlbertaMesh.ca"
               initialHeight={351}
             />
+            <AlbertaMeshBanner
+              id="potato"
+              title="Potato Mesh YYC - AlbertaMesh.ca"
+              initialHeight={197}
+            />
           </div>
 
           {/* CTAs — now three buttons */}
